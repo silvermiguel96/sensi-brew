@@ -22,11 +22,11 @@ export function SrmColorPill({ hex, min, max }: SrmColorPillProps) {
         style={{ backgroundColor: hex }}
         aria-hidden
       />
-      <span className="text-xs leading-tight">
+      <span className="text-sm leading-tight">
         <span className="block font-bold text-sb-text tabular-nums">
           SRM {min}–{max}
         </span>
-        <span className="block text-[10px] font-medium tracking-widest text-sb-muted uppercase">
+        <span className="block text-xs font-medium tracking-widest text-sb-muted uppercase">
           Color {hex}
         </span>
       </span>

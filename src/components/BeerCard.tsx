@@ -82,10 +82,10 @@ export function BeerCard({ beer, index, query }: BeerCardProps) {
 
         <div className="relative min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <span className="rounded-md bg-amber-500/10 px-1.5 py-0.5 text-xs font-bold text-sb-accent">
+            <span className="rounded-md bg-amber-500/10 px-2 py-1 text-sm font-bold text-sb-accent">
               {beer.id}
             </span>
-            <span className="truncate text-xs text-sb-muted">
+            <span className="truncate text-sm text-sb-muted">
               {highlight(beer.category, query)}
             </span>
           </div>
@@ -94,7 +94,7 @@ export function BeerCard({ beer, index, query }: BeerCardProps) {
             {highlight(beer.name, query)}
           </h2>
 
-          <p className="mt-1 text-xs tabular-nums text-sb-muted">
+          <p className="mt-1.5 text-sm tabular-nums text-sb-muted">
             IBU {formatRange(ibu)}
             <span className="mx-1.5 text-zinc-600">·</span>
             SRM {formatRange(srm)}
@@ -102,7 +102,7 @@ export function BeerCard({ beer, index, query }: BeerCardProps) {
             ABV {formatRange(abv)}
             {abv ? '%' : ''}
           </p>
-          <p className="mt-1 text-xs text-sb-muted">
+          <p className="mt-1 text-sm text-sb-muted">
             {beer.glass.type} · {beer.glass.capacityMl} ml
           </p>
 
@@ -110,7 +110,7 @@ export function BeerCard({ beer, index, query }: BeerCardProps) {
             {beer.sensoryProfile.descriptors.slice(0, 3).map((d) => (
               <span
                 key={d}
-                className="rounded-full bg-sb-fill px-2.5 py-0.5 text-[11px] font-medium text-sb-muted"
+                className="rounded-full bg-sb-fill px-2.5 py-1 text-xs font-medium text-sb-muted"
               >
                 {d}
               </span>

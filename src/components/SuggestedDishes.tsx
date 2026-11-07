@@ -41,9 +41,9 @@ function DishCard({ dish, index }: DishCardProps) {
 
         {/* Category */}
         <span
-          className={`absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase ${category.chipClass}`}
+          className={`absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-bold tracking-wide uppercase ${category.chipClass}`}
         >
-          <Icon className="h-3 w-3" />
+          <Icon className="h-3.5 w-3.5" />
           {category.label}
         </span>
 
@@ -67,13 +67,13 @@ function DishCard({ dish, index }: DishCardProps) {
 
       {/* Content */}
       <div className="p-4">
-        <h3 className="text-sm leading-snug font-bold text-sb-title">{dish.name}</h3>
+        <h3 className="text-base leading-snug font-bold text-sb-title">{dish.name}</h3>
 
         <motion.span
           initial={reduceMotion ? false : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.05 + index * 0.05 }}
-          className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1 text-[11px] font-semibold text-sb-accent transition-colors group-hover:bg-amber-500/15"
+          className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1.5 text-sm font-semibold text-sb-accent transition-colors group-hover:bg-amber-500/15"
         >
           <Sparkles className="h-3 w-3 text-sb-accent" />
           {dish.principle}

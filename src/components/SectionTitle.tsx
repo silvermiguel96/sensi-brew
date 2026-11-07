@@ -23,7 +23,7 @@ export function SectionTitle({ icon, title, hint }: SectionTitleProps) {
       <h2 className="font-serif text-lg font-medium tracking-wide text-sb-text">
         {title}
       </h2>
-      {hint && <span className="text-xs font-medium text-sb-muted">{hint}</span>}
+      {hint && <span className="text-sm font-medium text-sb-muted">{hint}</span>}
     </motion.div>
   )
 }

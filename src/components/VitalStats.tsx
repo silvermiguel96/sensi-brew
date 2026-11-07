@@ -32,11 +32,11 @@ function StatBar({
   return (
     <div>
       <div className="mb-2 flex items-baseline justify-between gap-2">
-        <span className="flex items-center gap-1.5 text-xs font-medium tracking-widest text-sb-muted uppercase">
+        <span className="flex items-center gap-1.5 text-sm font-medium tracking-widest text-sb-muted uppercase">
           {icon}
           {label}
         </span>
-        <span className="text-sm font-medium text-sb-text tabular-nums">
+        <span className="text-base font-medium text-sb-text tabular-nums">
           {format(min)}–{format(maxVal)}{' '}
           <span className="font-medium text-sb-muted">{unit}</span>
         </span>
@@ -63,11 +63,11 @@ function StatRow(props: Omit<StatBarProps, 'range'> & { range: Range | null }) {
   if (!props.range) {
     return (
       <div className="flex items-baseline justify-between gap-2">
-        <span className="flex items-center gap-1.5 text-xs font-medium tracking-widest text-sb-muted uppercase">
+        <span className="flex items-center gap-1.5 text-sm font-medium tracking-widest text-sb-muted uppercase">
           {props.icon}
           {props.label}
         </span>
-        <span className="text-sm font-medium text-sb-muted">Variable</span>
+        <span className="text-base font-medium text-sb-muted">Variable</span>
       </div>
     )
   }

@@ -87,14 +87,18 @@ html[data-theme='light'] {
 
 /* ── Base ───────────────────────────────────────────────────── */
 html {
+  font-size: 16px;
   scroll-behavior: smooth;
   -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
 }
 
 body {
   background: var(--color-sb-bg);
   color: var(--color-sb-text);
   font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 

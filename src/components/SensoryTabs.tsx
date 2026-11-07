@@ -56,7 +56,7 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
               aria-controls={`sensory-panel-${tab.key}`}
               tabIndex={isActive ? 0 : -1}
               onClick={() => setActive(tab.key)}
-              className={`relative flex flex-1 items-center justify-center gap-1.5 rounded-full px-2.5 py-2.5 text-xs font-bold whitespace-nowrap transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none sm:text-sm ${
+              className={`relative flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-full px-2.5 py-2.5 text-sm font-bold whitespace-nowrap transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none ${
                 isActive ? 'text-zinc-950' : 'text-sb-muted hover:text-sb-text'
               }`}
             >
@@ -92,7 +92,7 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
             exit={reduceMotion ? undefined : { opacity: 0, x: -14 }}
             transition={{ duration: 0.3, ease: [0.25, 1, 0.5, 1] }}
           >
-            <p className="text-pretty text-sm leading-relaxed text-sb-body">
+            <p className="text-pretty text-base leading-relaxed text-sb-body">
               {profile[active]}
             </p>
           </motion.div>

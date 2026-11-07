@@ -6,10 +6,16 @@ import { SectionTitle } from './SectionTitle'
 interface PairingCardProps {
   pairing: Pairing
   title?: string
+  /** Hide the chemistry blurb (casual mode shows it in the deep-dive accordion). */
+  showChemistry?: boolean
 }
 
 /** Food pairing card with its chemical justification. */
-export function PairingCard({ pairing, title = 'Maridaje recomendado' }: PairingCardProps) {
+export function PairingCard({
+  pairing,
+  title = 'Maridaje recomendado',
+  showChemistry = true,
+}: PairingCardProps) {
   const reduceMotion = useReducedMotion()
 
   return (
@@ -34,22 +40,24 @@ export function PairingCard({ pairing, title = 'Maridaje recomendado' }: Pairing
         {pairing.keyIngredients.map((ingredient) => (
           <span
             key={ingredient}
-            className="rounded-full bg-sb-fill px-2.5 py-1 text-xs font-medium text-sb-body"
+            className="rounded-full bg-sb-fill px-3 py-1.5 text-sm font-medium text-sb-body"
           >
             {ingredient}
           </span>
         ))}
       </div>
 
-      <div className="mt-4 border-l-2 border-amber-500/30 pl-4">
-        <p className="mb-1.5 flex items-center gap-1.5 text-[11px] font-bold tracking-widest text-sb-accent uppercase">
-          <FlaskConical className="h-3.5 w-3.5" />
-          Justificación química
-        </p>
-        <p className="text-pretty text-sm leading-relaxed text-sb-body">
-          {pairing.chemistry}
-        </p>
-      </div>
+      {showChemistry && (
+        <div className="mt-4 border-l-2 border-amber-500/30 pl-4">
+          <p className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-widest text-sb-accent uppercase">
+            <FlaskConical className="h-3.5 w-3.5" />
+            Justificación química
+          </p>
+          <p className="text-pretty text-base leading-relaxed text-sb-body">
+            {pairing.chemistry}
+          </p>
+        </div>
+      )}
     </motion.div>
   )
 }

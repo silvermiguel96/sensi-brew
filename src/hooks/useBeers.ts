@@ -22,7 +22,7 @@ const comparators = {
 
 /** Search, category filter and sort state of the Home catalog for a guide. */
 export function useBeers(guide: Guide) {
-  const [query, setQuery] = useState('')
+  const [query, setQueryState] = useState('')
   const [category, setCategory] = useState<string | null>(null)
   const [sortOrder, setSortOrder] = useState<SortOrder>('relevant')
   const [prevGuide, setPrevGuide] = useState(guide)
@@ -35,6 +35,12 @@ export function useBeers(guide: Guide) {
 
   const categories = useMemo(() => getCategories(guide), [guide])
 
+  /** Typing/pasting a query clears the category chip so AND-filter never hides matches. */
+  const setQuery = (value: string) => {
+    setQueryState(value)
+    if (value.trim()) setCategory(null)
+  }
+
   // Defer the query so typing stays responsive while filtering
   const deferredQuery = useDeferredValue(query)
   const results = useMemo(() => {
@@ -43,13 +49,15 @@ export function useBeers(guide: Guide) {
     return [...base].sort(comparators[sortOrder])
   }, [guide, deferredQuery, category, sortOrder])
 
+  /** Activating a category clears the search box (browse vs search). */
   const toggleCategory = (cat: string) => {
     setCategory((prev) => (prev === cat ? null : cat))
+    setQueryState('')
   }
 
   /** Clears search, filter and sort (used by the empty state). */
   const clearFilters = () => {
-    setQuery('')
+    setQueryState('')
     setCategory(null)
     setSortOrder('relevant')
   }

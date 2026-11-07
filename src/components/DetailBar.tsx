@@ -24,18 +24,18 @@ export function DetailBar({ title }: { title: string }) {
   }
 
   return (
-    <div className="flex items-center justify-between">
+    <div className="flex items-center justify-between gap-3">
       <Link
         to="/"
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-sb-muted transition-colors hover:text-sb-accent focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+        className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-1 text-base font-medium text-sb-muted transition-colors hover:text-sb-accent focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
       >
-        <ArrowLeft className="h-4 w-4" aria-hidden /> Catálogo
+        <ArrowLeft className="h-4 w-4" aria-hidden /> Inicio
       </Link>
       <button
         type="button"
         onClick={share}
         aria-live="polite"
-        className="inline-flex items-center gap-1.5 rounded-full border border-sb-border bg-sb-fill px-3 py-1.5 text-xs font-semibold text-sb-body transition-colors hover:border-sb-border-strong hover:bg-sb-fill-strong hover:text-sb-title focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+        className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-sb-border bg-sb-fill px-4 py-2 text-sm font-semibold text-sb-body transition-colors hover:border-sb-border-strong hover:bg-sb-fill-strong hover:text-sb-title focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
       >
         {copied ? (
           <>

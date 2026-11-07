@@ -28,7 +28,7 @@ function IosSteps({ compact = false }: { compact?: boolean }) {
     <ol className={`flex flex-col gap-2 ${compact ? 'text-xs' : 'text-sm'}`}>
       {steps.map(({ icon: Icon, text }, i) => (
         <li key={i} className="flex items-start gap-2.5 text-sb-body">
-          <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-500/15 text-[11px] font-bold text-sb-accent">
+          <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-500/15 text-xs font-bold text-sb-accent">
             {i + 1}
           </span>
           <Icon className="mt-0.5 h-4 w-4 shrink-0 text-sb-accent" aria-hidden />
@@ -124,7 +124,7 @@ export function InstallBanner() {
               Se abre desde tu pantalla de inicio, arranca al instante y funciona
               sin internet. Como si fuera una app de verdad —porque lo es.
             </p>
-            <ul className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-medium text-sb-muted">
+            <ul className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium text-sb-muted">
               <li className="inline-flex items-center gap-1">
                 <WifiOff className="h-3 w-3 text-sb-accent" aria-hidden /> 100% offline
               </li>
@@ -144,7 +144,7 @@ export function InstallBanner() {
               type="button"
               onClick={action.onClick}
               aria-expanded={action.expanded}
-              className="btn-accent px-5 py-2.5 text-sm"
+              className="btn-accent min-h-11 px-5 py-2.5 text-base"
             >
               {action.icon && <action.icon className="h-4 w-4" aria-hidden />}
               {action.label}
@@ -153,7 +153,7 @@ export function InstallBanner() {
           <button
             type="button"
             onClick={postpone}
-            className="inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-medium text-sb-muted transition-colors hover:text-sb-text focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+            className="inline-flex min-h-11 items-center justify-center rounded-full px-4 py-2 text-base font-medium text-sb-muted transition-colors hover:text-sb-text focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
           >
             <X className="mr-1 h-3.5 w-3.5" aria-hidden />
             Ahora no
