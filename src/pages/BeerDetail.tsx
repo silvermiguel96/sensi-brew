@@ -282,10 +282,10 @@ export function BeerDetail({ guide, setGuide, mode }: BeerDetailProps) {
           <div className="mt-10">{technicalBlock}</div>
         )}
 
-        <nav className="mt-10 flex items-stretch justify-between gap-3">
+        <nav className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-stretch">
           <Link
             to={`/estilo/${prev.id}`}
-            className="glass-panel glow-hover group flex min-h-16 flex-1 items-center gap-3 rounded-2xl p-4 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+            className="glass-panel glow-hover group flex min-h-16 min-w-0 flex-1 items-center gap-3 rounded-2xl p-3 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none sm:p-4"
           >
             <ArrowLeft className="h-4 w-4 shrink-0 text-sb-muted transition-transform group-hover:-translate-x-0.5" aria-hidden />
             <span className="min-w-0">
@@ -297,7 +297,7 @@ export function BeerDetail({ guide, setGuide, mode }: BeerDetailProps) {
           </Link>
           <Link
             to={`/estilo/${next.id}`}
-            className="glass-panel glow-hover group flex min-h-16 flex-1 items-center justify-end gap-3 rounded-2xl p-4 text-right focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+            className="glass-panel glow-hover group flex min-h-16 min-w-0 flex-1 items-center gap-3 rounded-2xl p-3 text-left focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none sm:justify-end sm:p-4 sm:text-right"
           >
             <span className="min-w-0">
               <span className="block text-sm text-sb-muted">Siguiente</span>

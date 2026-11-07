@@ -79,6 +79,11 @@ function CasualHome({ guide }: { guide: Guide }) {
 
   const resultCount =
     direction === 'food' ? foodResults.length : drinkResults.length
+  const trimmedQuery = query.trim()
+  const dishLabel =
+    direction === 'food' && dishCategory
+      ? DISH_CATEGORIES[dishCategory].label
+      : null
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-20 sm:px-6">
@@ -143,7 +148,7 @@ function CasualHome({ guide }: { guide: Guide }) {
         </div>
 
         <div className="relative mt-4">
-          <Search className="pointer-events-none absolute top-1/2 left-4 h-5 w-5 -translate-y-1/2 text-sb-muted" />
+          <Search className="pointer-events-none absolute top-1/2 left-3.5 h-5 w-5 -translate-y-1/2 text-sb-muted" />
           <input
             ref={inputRef}
             type="search"
@@ -160,7 +165,7 @@ function CasualHome({ guide }: { guide: Guide }) {
                 : 'Buscar por tipo de cerveza'
             }
             aria-keyshortcuts="/ Escape"
-            className="glass-panel w-full rounded-2xl py-4 pr-12 pl-12 text-base text-sb-text transition-shadow duration-200 placeholder:text-sb-muted focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+            className="glass-panel w-full rounded-2xl py-3 pr-11 pl-11 text-base text-sb-text transition-shadow duration-200 placeholder:text-sb-muted focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
           />
           {query && (
             <button
@@ -174,7 +179,7 @@ function CasualHome({ guide }: { guide: Guide }) {
           )}
         </div>
 
-        {direction === 'food' && (
+        {direction === 'food' && !trimmedQuery && (
           <div className="mt-4 flex flex-wrap justify-center gap-2">
             <FoodCategoryChips
               dishCategory={dishCategory}
@@ -199,6 +204,11 @@ function CasualHome({ guide }: { guide: Guide }) {
             : resultCount === 1
               ? 'estilo'
               : 'estilos'}
+          {trimmedQuery ? (
+            <span className="text-zinc-600"> · «{trimmedQuery}»</span>
+          ) : dishLabel ? (
+            <span className="text-zinc-600"> · {dishLabel}</span>
+          ) : null}
         </p>
       </div>
 
@@ -226,6 +236,13 @@ function CasualHome({ guide }: { guide: Guide }) {
               ? 'Prueba con “hamburguesa”, “ceviche” o “chocolate”.'
               : 'Prueba con “IPA”, “stout” o “lager”.'
           }
+          criteria={
+            trimmedQuery
+              ? `«${trimmedQuery}»`
+              : dishLabel
+                ? dishLabel
+                : null
+          }
           hasFilters={hasFilters}
           onClear={clearFilters}
         />
@@ -249,21 +266,24 @@ function FoodCategoryChips({
         label="Todas"
         active={!dishCategory}
         onClick={onSelectAll}
+        className={dishCategory ? 'max-sm:hidden' : undefined}
       />
       {DISH_CATEGORY_KEYS.map((key) => {
         const config = DISH_CATEGORIES[key]
         const Icon = config.icon
+        const selected = dishCategory === key
+        const hideOnMobile = dishCategory !== null && !selected
         return (
           <button
             key={key}
             type="button"
-            aria-pressed={dishCategory === key}
+            aria-pressed={selected}
             onClick={() => onToggle(key)}
             className={`inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full px-4 text-sm font-semibold whitespace-nowrap transition-all duration-200 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none ${
-              dishCategory === key
+              selected
                 ? 'bg-amber-500 text-zinc-950 shadow-[0_0_40px_rgba(251,191,36,0.15)]'
                 : 'text-sb-muted ring-1 ring-sb-border hover:bg-sb-fill hover:text-sb-text'
-            }`}
+            } ${hideOnMobile ? 'max-sm:hidden' : ''}`}
           >
             <Icon className="h-4 w-4" aria-hidden />
             {config.label}
@@ -290,6 +310,7 @@ function CatalogHome({ guide }: { guide: Guide }) {
     hasFilters,
   } = useBeers(guide)
   const inputRef = useRef<HTMLInputElement>(null)
+  const trimmedQuery = query.trim()
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -335,7 +356,7 @@ function CatalogHome({ guide }: { guide: Guide }) {
         className="mt-6"
       >
         <div className="relative">
-          <Search className="pointer-events-none absolute top-1/2 left-4 h-5 w-5 -translate-y-1/2 text-sb-muted" />
+          <Search className="pointer-events-none absolute top-1/2 left-3.5 h-5 w-5 -translate-y-1/2 text-sb-muted" />
           <input
             ref={inputRef}
             type="search"
@@ -344,7 +365,7 @@ function CatalogHome({ guide }: { guide: Guide }) {
             placeholder="Buscar estilo, categoría, descriptor o plato…"
             aria-label="Buscar estilo de cerveza"
             aria-keyshortcuts="/ Escape"
-            className="glass-panel w-full rounded-2xl py-4 pr-12 pl-12 text-base text-sb-text transition-shadow duration-200 placeholder:text-sb-muted focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+            className="glass-panel w-full rounded-2xl py-3 pr-11 pl-11 text-base text-sb-text transition-shadow duration-200 placeholder:text-sb-muted focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
           />
           {query && (
             <button
@@ -358,17 +379,27 @@ function CatalogHome({ guide }: { guide: Guide }) {
           )}
         </div>
 
-        <div className="mt-4 flex flex-wrap justify-center gap-2">
-          <CategoryChip label="Todas" active={!category} onClick={() => setCategory(null)} />
-          {categories.map((cat) => (
+        {!trimmedQuery && (
+          <div className="mt-4 flex flex-wrap justify-center gap-2">
             <CategoryChip
-              key={cat}
-              label={cat}
-              active={category === cat}
-              onClick={() => toggleCategory(cat)}
+              label="Todas"
+              active={!category}
+              onClick={() => setCategory(null)}
+              className={category ? 'max-sm:hidden' : undefined}
             />
-          ))}
-        </div>
+            {categories.map((cat) => (
+              <CategoryChip
+                key={cat}
+                label={cat}
+                active={category === cat}
+                onClick={() => toggleCategory(cat)}
+                className={
+                  category && category !== cat ? 'max-sm:hidden' : undefined
+                }
+              />
+            ))}
+          </div>
+        )}
       </motion.div>
 
       <div className="mt-8 mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -378,10 +409,16 @@ function CatalogHome({ guide }: { guide: Guide }) {
           className="text-sm font-medium tracking-wide text-sb-muted"
         >
           {results.length} {results.length === 1 ? 'estilo' : 'estilos'}
-          <span className="text-zinc-600">
-            {' '}
-            · BJCP {guide} ({catalogs[guide].length})
-          </span>
+          {trimmedQuery ? (
+            <span className="text-zinc-600"> · «{trimmedQuery}»</span>
+          ) : category ? (
+            <span className="text-zinc-600"> · {category}</span>
+          ) : (
+            <span className="text-zinc-600">
+              {' '}
+              · BJCP {guide} ({catalogs[guide].length})
+            </span>
+          )}
         </p>
 
         <label className="flex min-h-11 items-center gap-2 text-sm font-medium text-sb-muted">
@@ -411,6 +448,7 @@ function CatalogHome({ guide }: { guide: Guide }) {
       ) : (
         <EmptyState
           message='Prueba con otro término, por ejemplo “citr”, “tostado” o “ceviche”.'
+          criteria={trimmedQuery ? `«${trimmedQuery}»` : category}
           hasFilters={hasFilters}
           onClear={clearFilters}
         />
@@ -421,13 +459,21 @@ function CatalogHome({ guide }: { guide: Guide }) {
 
 function EmptyState({
   message,
+  criteria,
   hasFilters,
   onClear,
 }: {
   message: string
+  criteria?: string | null
   hasFilters: boolean
   onClear: () => void
 }) {
+  const title = criteria
+    ? criteria.startsWith('«')
+      ? `Sin resultados para ${criteria}`
+      : `Sin resultados en ${criteria}`
+    : 'Sin resultados'
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
@@ -435,7 +481,7 @@ function EmptyState({
       className="glass-panel rounded-2xl py-16 text-center"
     >
       <Beer className="mx-auto h-10 w-10 text-sb-accent/70" aria-hidden />
-      <p className="mt-3 text-lg font-semibold text-sb-text">Sin resultados</p>
+      <p className="mt-3 text-lg font-semibold text-sb-text">{title}</p>
       <p className="mt-1 px-4 text-base text-sb-muted">{message}</p>
       {hasFilters && (
         <button type="button" onClick={onClear} className="btn-accent mt-5 min-h-11 px-5 py-2.5 text-base">
@@ -451,10 +497,12 @@ function CategoryChip({
   label,
   active,
   onClick,
+  className,
 }: {
   label: string
   active: boolean
   onClick: () => void
+  className?: string
 }) {
   return (
     <button
@@ -465,7 +513,7 @@ function CategoryChip({
         active
           ? 'bg-amber-500 text-zinc-950 shadow-[0_0_40px_rgba(251,191,36,0.15)]'
           : 'text-sb-muted ring-1 ring-sb-border hover:bg-sb-fill hover:text-sb-text'
-      }`}
+      }${className ? ` ${className}` : ''}`}
     >
       {label}
     </button>
