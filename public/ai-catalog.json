@@ -7,17 +7,26 @@
   },
   "entries": [
     {
-      "identifier": "urn:air:sensibrew.app:skills:bjcp-2021",
-      "displayName": "Catálogo Sensorial de Estilos BJCP 2021",
-      "description": "Base de datos y referencia sensorial de 127 estilos oficiales de cerveza BJCP 2021 con estadísticas vitales (IBU, SRM, ABV), descriptores organolépticos y maridajes gastronómicos.",
-      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
-      "url": "https://sensibrew.app/llms.txt",
+      "identifier": "urn:air:sensibrew.app:skills:beer-food-pairing",
+      "displayName": "Maridajes de cerveza y comida (estilos BJCP 2021 y 2015)",
+      "description": "Qué cerveza pedir con cada comida: 127 estilos de cerveza (guía BJCP 2021, con la edición 2015 para comparar) con sabores, IBU, SRM, ABV, vaso y platos sugeridos, incluidos platos paisas de Medellín.",
+      "type": "text/markdown",
+      "url": "https://sensibrew.app/llms-full.txt",
       "representativeQueries": [
-        "¿Cuáles son los descriptores sensoriales y maridajes de una American Pale Ale 18B?",
-        "¿Qué rango de IBU, SRM y ABV tiene una Irish Stout?",
-        "Buscar maridajes recomendados para una cerveza lupulada o maltosa según BJCP"
+        "¿Qué cerveza va con una bandeja paisa?",
+        "¿Con qué comida va una American IPA?",
+        "¿Qué IBU, SRM y ABV tiene una Irish Stout?"
       ],
-      "tags": ["cerveza", "bjcp", "maridaje", "sensorial", "ibu", "srm", "cata"]
+      "tags": [
+        "cerveza",
+        "maridaje",
+        "comida",
+        "medellín",
+        "bjcp",
+        "ibu",
+        "srm",
+        "abv"
+      ]
     }
   ]
 }

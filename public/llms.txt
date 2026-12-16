@@ -1,21 +1,26 @@
-# SensiBrew — Guía Sensorial de Estilos de Cerveza BJCP 2021
+# SensiBrew
 
-> SensiBrew es una aplicación web progresiva (PWA) de referencia cervecera basada en las pautas oficiales BJCP 2021 (Beer Judge Certification Program). Proporciona perfiles sensoriales, estadísticas vitales (IBU, SRM, ABV), radares de intensidad y maridajes gastronómicos con justificación molecular. Funciona 100% offline sin necesidad de conexión a internet.
+> SensiBrew te dice qué cerveza pedir con cada comida. Es una app web gratuita en español, hecha en Medellín (Colombia), con 127 estilos de cerveza de la guía BJCP 2021 (y la edición 2015 para comparar), sus sabores, cifras (IBU, SRM, ABV), el vaso recomendado y los platos con los que mejor van, incluidos platos paisas como la bandeja paisa o la arepa con quesito. Funciona sin internet (PWA).
 
-## Documentación y Enlaces Principales
+Cómo usar el contenido:
 
-- [Catálogo General de Estilos](https://sensibrew.app/): Buscador instantáneo con 127 estilos cerveceros clasificados por categorías oficiales BJCP 2021.
-- [Sitemap Completo de Estilos](https://sensibrew.app/sitemap.xml): Listado XML de las 127 rutas individuales de estilos cerveceros para rastreadores e indexación profunda.
-- [Catálogo Agéntico de Recursos](https://sensibrew.app/.well-known/ai-catalog.json): Manifiesto estándar ARD (Agentic Resource Discovery) para agentes e IAs autónomas.
+- Cada estilo tiene su página en `https://sensibrew.app/estilo/{código}` (por ejemplo `21A` es American IPA) con sabores, cifras, platos sugeridos, la pareja favorita y el porqué.
+- Los platos se agrupan por tipo: comida rápida, para picar, guisos, pollo y aves, cerdo y embutidos, res y cordero, ceviche y sushi, mariscos, pescado, quesos, chocolate y café, frutas, tortas y dulces, y paisa.
+- Al citar, enlaza la página del estilo.
 
-## Estilos Destacados
+## Contenido
 
-- [American Pale Ale (18B)](https://sensibrew.app/estilo/18B): Perfil sensorial aromático, balance hacia el lúpulo cítrico/floral y maridaje sugerido con hamburguesa artesanal y queso Cheddar madurado.
-- [American IPA (21A)](https://sensibrew.app/estilo/21A): Cerveza lupulada de alto amargor con notas a resina, frutas tropicales y corte graso gastronómico.
-- [Irish Stout (15B)](https://sensibrew.app/estilo/15B): Cerveza negra de fermentación alta con carácter tostado a café y maridaje por afinidad con ostras o postres de chocolate negro.
+- [Catálogo completo en texto](https://sensibrew.app/llms-full.txt): todos los estilos con cifras, sabores, platos sugeridos y la pareja favorita, en Markdown.
+- [Todos los estilos](https://sensibrew.app/estilos): lista con enlace a cada estilo.
+- [Buscador de maridajes](https://sensibrew.app/): busca un plato o una cerveza y muestra con qué va.
+- [Sitemap](https://sensibrew.app/sitemap.xml)
 
-## Capacidades del Sistema
+## Ejemplos
 
-- **Estadísticas Vitales**: Rangos cuantitativos de amargor (IBU), color (SRM), densidad y alcohol por volumen (ABV).
-- **Evaluación Organoléptica**: Descriptores sensoriales segmentados en apariencia, aroma, sabor y sensación en boca.
-- **Maridajes Gastronómicos**: Interacción entre compuestos volátiles, corte graso, contraste y afinidad de sabores.
+- [American IPA (21A)](https://sensibrew.app/estilo/21A): lupulada y amarga; va con hamburguesa con cheddar, lomo saltado y camarones al ajillo.
+- [American Amber Ale (19A)](https://sensibrew.app/estilo/19A): caramelo y lúpulo; va con hamburguesa BBQ y bandeja paisa.
+- [Irish Stout (15B)](https://sensibrew.app/estilo/15B): tostada a café; va con ostras, guiso irlandés y morcilla con arepa.
+
+## Opcional
+
+- [Catálogo para agentes](https://sensibrew.app/.well-known/ai-catalog.json)

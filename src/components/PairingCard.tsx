@@ -1,20 +1,17 @@
 import type { Pairing } from '../types/beer'
 import { motion, useReducedMotion } from 'framer-motion'
-import { FlaskConical, UtensilsCrossed } from 'lucide-react'
+import { UtensilsCrossed } from 'lucide-react'
 import { SectionTitle } from './SectionTitle'
 
 interface PairingCardProps {
   pairing: Pairing
   title?: string
-  /** Hide the chemistry blurb (casual mode shows it in the deep-dive accordion). */
-  showChemistry?: boolean
 }
 
-/** Food pairing card with its chemical justification. */
+/** Food pairing card; the chemistry reads as an editorial pull-quote. */
 export function PairingCard({
   pairing,
   title = 'Maridaje recomendado',
-  showChemistry = true,
 }: PairingCardProps) {
   const reduceMotion = useReducedMotion()
 
@@ -47,17 +44,14 @@ export function PairingCard({
         ))}
       </div>
 
-      {showChemistry && (
-        <div className="mt-4 border-l-2 border-amber-500/30 pl-4">
-          <p className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-widest text-sb-accent uppercase">
-            <FlaskConical className="h-3.5 w-3.5" />
-            Justificación química
-          </p>
-          <p className="text-pretty text-base leading-relaxed text-sb-body">
-            {pairing.chemistry}
-          </p>
-        </div>
-      )}
+      <div className="mt-5 border-l-4 border-sb-brand pl-4">
+        <p className="mb-1.5 text-xs font-bold tracking-widest text-sb-accent uppercase">
+          Por qué funciona
+        </p>
+        <p className="text-pretty font-serif text-lg leading-relaxed text-sb-body">
+          {pairing.chemistry}
+        </p>
+      </div>
     </motion.div>
   )
 }

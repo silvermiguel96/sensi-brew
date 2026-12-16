@@ -57,13 +57,13 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
               tabIndex={isActive ? 0 : -1}
               onClick={() => setActive(tab.key)}
               className={`relative flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-full px-2.5 py-2.5 text-sm font-bold whitespace-nowrap transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none ${
-                isActive ? 'text-zinc-950' : 'text-sb-muted hover:text-sb-text'
+                isActive ? 'text-sb-on-brand' : 'text-sb-muted hover:text-sb-text'
               }`}
             >
               {isActive && (
                 <motion.span
                   layoutId="sensory-tab-indicator"
-                  className="absolute inset-0 rounded-full bg-amber-500"
+                  className="absolute inset-0 rounded-full bg-sb-brand"
                   transition={
                     reduceMotion
                       ? { duration: 0 }

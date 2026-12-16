@@ -10,8 +10,14 @@ export function NotFound() {
   useEffect(() => {
     const prevTitle = document.title
     document.title = 'Página no encontrada — SensiBrew'
+    // Soft 404 (the SPA answers 200): tell search engines not to index it.
+    const robots = document.createElement('meta')
+    robots.name = 'robots'
+    robots.content = 'noindex'
+    document.head.append(robots)
     return () => {
       document.title = prevTitle
+      robots.remove()
     }
   }, [])
 
@@ -24,20 +30,20 @@ export function NotFound() {
     >
       <div className="glass-panel rounded-2xl px-6 py-12">
         <Compass className="mx-auto h-10 w-10 text-sb-accent/80" aria-hidden />
-        <p className="text-gradient-gold mt-4 font-serif text-5xl font-bold">404</p>
+        <p className="text-sb-accent mt-4 font-serif text-5xl font-bold">404</p>
         <h1 className="mt-3 text-xl font-semibold text-sb-text">
-          Esta ruta no existe
+          Uy, esta ruta no existe
         </h1>
         <p className="text-balance mx-auto mt-2 max-w-sm text-sm leading-relaxed text-sb-muted">
-          Puede que el enlace esté anticuado o que la dirección tenga un error.
-          El catálogo completo te espera.
+          El enlace puede estar viejo o tener un error. Devuélvete a la mesa,
+          que aquí todavía hay mucho por probar.
         </p>
         <Link
           to="/"
           className="btn-accent mt-6 px-5 py-2.5 text-sm"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden />
-          Volver al catálogo
+          Volver al inicio
         </Link>
       </div>
     </motion.div>

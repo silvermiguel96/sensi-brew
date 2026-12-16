@@ -6,14 +6,14 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff.svg?logo=vite&logoColor=white)](https://vite.dev)
 
-PWA **offline-first** para catadores y entusiastas de la cerveza, basada en las
-**guías BJCP 2015 y 2021**. Perfiles sensoriales, estadísticas vitales y **maridajes
-gastronómicos** con justificación química.
+PWA **offline-first** que te dice **qué cerveza pedir con cada comida**, hecha en
+Medellín. Platos paisas e internacionales, 127 estilos de las **guías BJCP 2021
+y 2015** con sabores, cifras (IBU, SRM, ABV) y el porqué de cada pareja.
 
-Sin base de datos: los catálogos viven en `src/data/beers-2021.json` y
-`src/data/beers-2015.json` y se empaquetan
-dentro del bundle, por eso **la app completa funciona sin internet** tras la
-primera visita.
+Los catálogos viven en `src/data/beers-2021.json` y `src/data/beers-2015.json`
+y se empaquetan en el bundle, por eso **el catálogo funciona sin internet**
+tras la primera visita. El widget de feedback (opcional) escribe en Firestore
+Spark cuando hay red; no hace falta para usar la guía.
 
 ## Stack
 
@@ -21,16 +21,32 @@ primera visita.
 - **Tailwind CSS v4** — todos los visuales (color SRM, copa, espuma, burbujas) se
   generan con CSS, sin assets de imagen
 - **vite-plugin-pwa** — service worker con precache de Workbox
-- **Recharts** — radar de perfil sensorial
 - **Framer Motion** — transiciones y animaciones de entrada
 - **Lucide React** — iconografía
+- **Firebase** (lazy) — widget de feedback → Firestore Spark + App Check
 
 ## Rutas
 
 | Ruta            | Contenido                                                          |
 | --------------- | ------------------------------------------------------------------ |
-| `/`             | Catálogo con buscador por estilo, categoría, descriptor o plato   |
-| `/estilo/:id`   | Ficha food-first del estilo en la guía activa (ej. `/estilo/18B`) |
+| `/`             | Un buscador para platos y estilos, chips por tipo de comida y «Hoy va» |
+| `/estilos`      | Catálogo completo con categorías y orden                           |
+| `/estilo/:id`   | Ficha del estilo en la edición activa (ej. `/estilo/18B`)          |
+
+## SEO, IA y producción
+
+`vite-seo.ts` (plugin de build, sin dependencias) genera a partir de los JSON:
+
+- una página HTML estática por ruta (`/`, `/estilos` y los 127 `/estilo/:id`)
+  con su `<title>`, descripción, canonical, Open Graph y JSON-LD, y el texto
+  real dentro de `#root` (React lo reemplaza al montar). Los buscadores y las
+  IAs que no ejecutan JS leen el contenido y el primer pintado no espera al JS;
+- `sitemap.xml` y `llms-full.txt` (catálogo completo en Markdown para IAs).
+
+Estáticos en `public/`: `robots.txt` (permite buscadores y bots de IA),
+`llms.txt`, `ai-catalog.json` (también en `/.well-known/`), `og-image.png`
+(1200×630) e íconos PNG/SVG. `vercel.json` define caché inmutable para
+`/assets/*` y cabeceras de seguridad.
 
 ## Comandos
 
@@ -77,7 +93,9 @@ El repo ya incluye `vercel.json`, así que el despliegue es automático:
 4. `npm run check` corre antes de cada build: tipos y lint deben pasar para
    publicar.
 
-No hay variables de entorno ni funciones serverless: es 100 % estático.
+El catálogo es estático. Para el widget de feedback, copia `.env.example` a
+`.env.local` (y las mismas `VITE_FIREBASE_*` en el dashboard de Vercel). No hay
+funciones serverless: solo el cliente Firebase + reglas en `firestore.rules`.
 
 ## Estructura
 
@@ -90,9 +108,13 @@ src/
 ├── lib/srm.ts             # escala SRM → colores CSS
 ├── lib/pairing.ts         # configuración visual de categorías de platos
 ├── lib/storage.ts         # localStorage seguro (modo privado)
+├── lib/firebase.ts        # submitFeedback (lazy Firebase)
 ├── hooks/                 # useBeers, useInstallPrompt, usePageMeta
-├── components/            # BeerCard, BeerGlass, SensoryRadar, VitalStats, SuggestedDishes…
-└── pages/                 # Home, BeerDetail y NotFound
+├── components/            # StyleCard, DishIllustration, SensoryBars…
+└── pages/                 # Home, Styles, BeerDetail y NotFound
+vite-seo.ts                # páginas estáticas, sitemap y llms-full (build)
+firestore.rules            # reglas create-only para /feedback
+firebase.json              # apunta a las rules
 ```
 
 ## Añadir un estilo

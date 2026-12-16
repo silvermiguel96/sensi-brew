@@ -1,5 +1,24 @@
+# SensiBrew: everything is public. Search engines and AI assistants welcome.
 User-agent: *
 Allow: /
 
-# Sitemap
+# AI crawlers and assistants (search, answers and training): explicitly allowed.
+# To opt out of training only, change "Allow" to "Disallow" for GPTBot,
+# ClaudeBot, Google-Extended, Applebot-Extended, CCBot and meta-externalagent.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://sensibrew.app/sitemap.xml

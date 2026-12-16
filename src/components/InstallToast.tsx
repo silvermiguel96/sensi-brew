@@ -63,7 +63,7 @@ export function InstallToast() {
           style={{ marginBottom: 'env(safe-area-inset-bottom)' }}
         >
           <div className="flex items-start gap-3">
-            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-amber-500/15 text-amber-500">
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-sb-brand/15 text-sb-accent">
               <Download className="h-4 w-4" aria-hidden />
             </span>
             <div className="min-w-0 flex-1">

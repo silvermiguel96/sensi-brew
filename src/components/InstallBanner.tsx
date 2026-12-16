@@ -28,7 +28,7 @@ function IosSteps({ compact = false }: { compact?: boolean }) {
     <ol className={`flex flex-col gap-2 ${compact ? 'text-xs' : 'text-sm'}`}>
       {steps.map(({ icon: Icon, text }, i) => (
         <li key={i} className="flex items-start gap-2.5 text-sb-body">
-          <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-500/15 text-xs font-bold text-sb-accent">
+          <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-sb-brand/15 text-xs font-bold text-sb-accent">
             {i + 1}
           </span>
           <Icon className="mt-0.5 h-4 w-4 shrink-0 text-sb-accent" aria-hidden />
@@ -113,7 +113,7 @@ export function InstallBanner() {
 
       <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-4">
-          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-amber-500/15 text-amber-500 ring-1 ring-sb-focus/40">
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-sb-brand/15 text-sb-accent ring-1 ring-sb-focus/40">
             <Download className="h-5 w-5" aria-hidden />
           </span>
           <div>

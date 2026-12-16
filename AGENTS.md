@@ -25,10 +25,12 @@ these rules, point out the conflict and ask.
 - **Vite 8 + React 19 + strict TypeScript** (SPA, no SSR).
 - **Tailwind CSS v4** (`@import 'tailwindcss'` + `@theme` in `src/index.css`,
   no `tailwind.config`).
-- **vite-plugin-pwa** (Workbox precache, offline-first), **Recharts**,
+- **vite-plugin-pwa** (Workbox precache, offline-first),
   **Framer Motion**, **Lucide React**, **react-router-dom**.
-- **No backend, no database, no Zod, no state library.** Data is static JSON
-  bundled with the app.
+- **No Zod, no state library.** Catalog data is static JSON bundled with the
+  app. **Exception:** Firestore Spark (client SDK + security rules only) for
+  the optional feedback widget (`feedback` collection). No Cloud Functions,
+  Auth, or other backends.
 
 ## 3. Language policy (strict)
 
@@ -40,7 +42,7 @@ these rules, point out the conflict and ask.
 | CSS classes/hooks, `data-*` attributes, `localStorage` keys, element ids | English |
 | Visible UI text, `aria-label`, `alt`, page titles/meta | **Spanish** |
 | Data text values (style descriptions, dish names, glass names) | **Spanish** |
-| URLs (`/estilo/:id`) | **Spanish** (public, indexed in `public/sitemap.xml`) |
+| URLs (`/estilo/:id`) | **Spanish** (public, indexed in the generated `sitemap.xml`) |
 
 Never mix languages inside an identifier (`toggleCategoria` is wrong,
 `toggleCategory` is right).
@@ -51,7 +53,7 @@ Never mix languages inside an identifier (`toggleCategoria` is wrong,
 - `PascalCase` for components, types and interfaces.
 - `SCREAMING_SNAKE_CASE` for module-level constant tables (`SORT_ORDERS`,
   `DISH_CATEGORIES`, `SRM_SCALE`).
-- One exported component per file, file named after it (`BeerCard.tsx`).
+- One exported component per file, file named after it (`StyleCard.tsx`).
 - Hooks start with `use` and live in `src/hooks/`.
 - Named exports only (except `App` default export used by `main.tsx`).
 
@@ -67,10 +69,18 @@ src/
 ├── lib/range.ts           # formatRange
 ├── lib/pairing.ts         # DISH_CATEGORIES (labels, icons, gradients)
 ├── lib/storage.ts         # readStorage / writeStorage (never throw)
+├── lib/firebase.ts        # lazy Firebase + submitFeedback (feedback widget)
 ├── hooks/                 # useBeers, useInstallPrompt, usePageMeta
-├── components/            # flat folder, no sub-folders
-└── pages/                 # Home, BeerDetail, NotFound
+├── components/            # flat folder, no sub-folders (incl. FeedbackWidget)
+└── pages/                 # Home (one search: dishes + styles), Styles (/estilos), BeerDetail, NotFound
 ```
+
+Root also has `firestore.rules` + `firebase.json` (rules deploy only) and
+`vite-seo.ts`: build plugin that writes a static HTML page per route (meta,
+canonical, JSON-LD, readable text in `#root`), `sitemap.xml` and
+`llms-full.txt` from the catalog JSON. Never hand-edit a sitemap; new routes
+are added there. `public/` holds `robots.txt`, `llms.txt`, `ai-catalog.json`,
+`og-image.png` and the icons.
 
 Reuse these instead of re-implementing:
 
@@ -78,6 +88,11 @@ Reuse these instead of re-implementing:
   (the inline theme script in `index.html` is the only exception).
 - SRM color → `srmToColor(srmMid(range))`.
 - Page title/description → `usePageMeta`.
+- Search box → `SearchInput`; filter pills → `FilterChip`; no results →
+  `EmptyState`; style card → `StyleCard`; dish drawing → `DishIllustration`
+  (picked from the dish name); dish type → `dishType` / `DISH_TYPES`;
+  featured pair → `DailyPairing`. Cards show no affinity (it only sorts).
+- There are no app "modes": one home, one style page, one detail page.
 - Section headings → `SectionTitle`. Primary button → `btn-accent` utility.
   Panels → `glass-panel` utility.
 
@@ -86,6 +101,8 @@ Reuse these instead of re-implementing:
 - There is **one** model: `Beer` in `src/types/beer.ts`. Do not add parallel
   models; extend `Beer` and both JSON files together.
 - Ranges are `[min, max]` tuples or `null` (variable). Radar intensity is 0–5.
+- `suggestedDishes[].local: true` marks a Medellín dish ("Paisa" chip and
+  badge). Add local dishes to both JSON files together; dishes have no emoji.
 - `glass.type` values are Spanish and are keys of `SILHOUETTES` in
   `BeerGlass.tsx`; adding a new glass means adding its silhouette.
 - JSON is cast with `as unknown as Beer[]` in `data/beers.ts`; keep the shape
@@ -95,8 +112,13 @@ Reuse these instead of re-implementing:
 
 - Use the theme tokens `sb-*` (`bg-sb-bg`, `text-sb-muted`, `border-sb-border`…)
   so light/dark themes work. Theme switches via `html[data-theme='light']`.
-- Palette: `slate`/`zinc` backgrounds + `amber`/`yellow` accents. Never
-  `gray`/`stone`.
+- Palette ("dorado cerveza"): warm white + ink in light (default), night bar
+  in dark. Amber brand surfaces use `bg-sb-brand` / `text-sb-on-brand` and
+  always an ink border (`border-sb-ink`); green accent text `text-sb-accent`. Do not hardcode `amber`/`zinc`/`gray`/`stone` classes
+  for UI chrome; per-beer color comes from `srmToColor(srmMid(range))`.
+- Display font is Fraunces (`font-serif`), body is Inter (`font-sans`).
+- `glass-panel` is now a flat paper card (ink border + hard offset shadow, no
+  blur); the name is kept to avoid a sweeping rename.
 - Images: generate them with CSS/SVG/emoji. No heavy assets unless asked.
 
 ## 8. Accessibility and motion (mandatory)
@@ -105,8 +127,7 @@ Reuse these instead of re-implementing:
   `focus-visible` rings on every interactive element.
 - Respect `prefers-reduced-motion` (`useReducedMotion()` from Framer Motion
   and the CSS media query).
-- Animate with Framer Motion; never animate Recharts' internal `<path>`
-  elements — animate the container.
+- Animate with Framer Motion.
 
 ## 9. Git (hard rule: read-only)
 
@@ -133,5 +154,7 @@ without a justified reason.
 
 ## 11. Out of scope (unless explicitly requested)
 
-Automated tests, Prettier, backend/DB, i18n libraries, additional UI or state
-libraries, and new data models.
+Automated tests, Prettier, i18n libraries, additional UI or state libraries,
+and new data models. Backend/DB is out of scope except the existing Firestore
+Spark feedback widget (rules + client `submitFeedback`); do not add Functions,
+Auth, or new collections unless explicitly requested.

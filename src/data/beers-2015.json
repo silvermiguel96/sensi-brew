@@ -55,42 +55,36 @@
       {
         "name": "Ceviche mixto",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 5,
         "principle": "Refresca el picor"
       },
       {
         "name": "Chicharrón de cerdo",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso fresco con aceituna",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Neutraliza la sal"
       },
       {
         "name": "Tiradito de pescado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Limpia el paladar"
       },
       {
         "name": "Sorbete de limón",
         "category": "dessert",
-        "emoji": "🍧",
         "affinity": 4,
         "principle": "Prolonga la frescura"
       },
       {
         "name": "Anticuchos",
         "category": "meat",
-        "emoji": "🍢",
         "affinity": 3,
         "principle": "Equilibra el ahumado"
       }
@@ -157,44 +151,45 @@
       {
         "name": "Alitas de pollo",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Enfría el picor"
       },
       {
         "name": "Hot dog",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Nachos con queso",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refresca el paladar"
       },
       {
         "name": "Ceviche de camarón",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Respeta lo cítrico"
       },
       {
         "name": "Papas fritas",
         "category": "meat",
-        "emoji": "🍟",
         "affinity": 5,
         "principle": "Corta lo salado"
       },
       {
         "name": "Helado de vainilla",
         "category": "dessert",
-        "emoji": "🍨",
         "affinity": 2,
         "principle": "Contraste frío"
+      },
+      {
+        "name": "Empanadas con ají",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Limpia lo frito",
+        "local": true
       }
     ],
     "glass": {
@@ -259,44 +254,45 @@
       {
         "name": "Empanadas de carne",
         "category": "meat",
-        "emoji": "🥟",
         "affinity": 4,
         "principle": "Acompaña la masa"
       },
       {
         "name": "Pizza de queso",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Pollo a la parrilla",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma suavidad"
       },
       {
         "name": "Fish and chips",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Limpia lo frito"
       },
       {
         "name": "Mazorca asada",
         "category": "meat",
-        "emoji": "🌽",
         "affinity": 4,
         "principle": "Replica el maíz"
       },
       {
         "name": "Galletas de mantequilla",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 3,
         "principle": "Eco de la malta"
+      },
+      {
+        "name": "Arepa con quesito",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -361,44 +357,45 @@
       {
         "name": "Ensalada de camarones",
         "category": "seafood",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Pollo al limón",
         "category": "meat",
-        "emoji": "🍋",
         "affinity": 4,
         "principle": "Eco cítrico"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Wrap de verduras",
         "category": "meat",
-        "emoji": "🌯",
         "affinity": 3,
         "principle": "Suma frescura"
       },
       {
         "name": "Sushi de salmón",
         "category": "seafood",
-        "emoji": "🍣",
         "affinity": 4,
         "principle": "Limpia el paladar"
       },
       {
         "name": "Tarta de frutas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Suaviza el dulzor"
+      },
+      {
+        "name": "Cazuela de mariscos",
+        "category": "seafood",
+        "affinity": 4,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -463,42 +460,36 @@
       {
         "name": "Tacos de pescado",
         "category": "seafood",
-        "emoji": "🌮",
         "affinity": 5,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Quesadilla",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Ceviche",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Respeta lo cítrico"
       },
       {
         "name": "Hamburguesa",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Acompaña sin tapar"
       },
       {
         "name": "Helado de limón",
         "category": "dessert",
-        "emoji": "🍨",
         "affinity": 3,
         "principle": "Sigue lo fresco"
       }
@@ -565,42 +556,36 @@
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Hamburguesa BBQ",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Sigue el caramelo"
       },
       {
         "name": "Pizza pepperoni",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Equilibra la grasa"
       },
       {
         "name": "Salmón a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Quesadilla de res",
         "category": "meat",
-        "emoji": "🌮",
         "affinity": 4,
         "principle": "Acompaña el dulzor"
       },
       {
         "name": "Pan de maíz",
         "category": "dessert",
-        "emoji": "🌽",
         "affinity": 3,
         "principle": "Reafirma la malta"
       }
@@ -667,42 +652,36 @@
       {
         "name": "Carne asada",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 5,
         "principle": "Eco del asado"
       },
       {
         "name": "Hamburguesa BBQ",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Suma caramelo"
       },
       {
         "name": "Frijoles con chorizo",
         "category": "meat",
-        "emoji": "🫘",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Queso gouda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza lo tostado"
       },
       {
         "name": "Pollo teriyaki",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Flan de caramelo",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 3,
         "principle": "Refleja el caramelo"
       }
@@ -769,44 +748,45 @@
       {
         "name": "Goulash",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Corta lo graso"
       },
       {
         "name": "Salchicha a la parrilla",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Queso Olomouc",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo curado"
       },
       {
         "name": "Trucha frita",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pretzel",
         "category": "meat",
-        "emoji": "🥨",
         "affinity": 4,
         "principle": "Eco del pan"
       },
       {
         "name": "Strudel de manzana",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Suaviza el dulzor"
+      },
+      {
+        "name": "Empanadas con ají",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Limpia lo frito",
+        "local": true
       }
     ],
     "glass": {
@@ -871,44 +851,45 @@
       {
         "name": "Cerdo asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del asado"
       },
       {
         "name": "Pato con col roja",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Queso Edam",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Carpa frita",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma amargor"
       },
       {
         "name": "Salchichón",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo salado"
       },
       {
         "name": "Palačinky",
         "category": "dessert",
-        "emoji": "🥞",
         "affinity": 3,
         "principle": "Contraste dulce"
+      },
+      {
+        "name": "Chicharrón con arepa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Corta la grasa",
+        "local": true
       }
     ],
     "glass": {
@@ -973,42 +954,36 @@
       {
         "name": "Rodilla de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco de la corteza"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza lo tostado"
       },
       {
         "name": "Trucha ahumada",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Acompaña lo ahumado"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Sigue la malta"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Replica el caramelo"
       }
@@ -1075,42 +1050,36 @@
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Equilibra la grasa"
       },
       {
         "name": "Estofado de venado",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso gouda envejecido",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo tostado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Contrasta el humo"
       },
       {
         "name": "Costillas glaseadas",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue el caramelo"
       },
       {
         "name": "Tarta de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Refleja el cacao"
       }
@@ -1177,44 +1146,45 @@
       {
         "name": "Weißwurst con pretzel",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Schnitzel",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Obatzda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Equilibra lo cremoso"
       },
       {
         "name": "Trucha a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Bizcocho de vainilla",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 3,
         "principle": "Suma dulzor de grano"
+      },
+      {
+        "name": "Pandebono",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Acompaña el pan",
+        "local": true
       }
     ],
     "glass": {
@@ -1279,42 +1249,36 @@
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Rodilla de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Obatzda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Pescado a la parrilla",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pretzel gigante",
         "category": "meat",
-        "emoji": "🥨",
         "affinity": 4,
         "principle": "Acompaña el pan"
       },
       {
         "name": "Strudel",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Suaviza el dulzor"
       }
@@ -1381,42 +1345,36 @@
       {
         "name": "Cochinillo asado",
         "category": "meat",
-        "emoji": "🐖",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Espárragos blancos con jamón",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Respeta lo primaveral"
       },
       {
         "name": "Queso gruyère",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza lo tostado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Equilibra el humo"
       },
       {
         "name": "Pollo en salsa cremosa",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Limpia lo cremoso"
       },
       {
         "name": "Tarta de miel",
         "category": "dessert",
-        "emoji": "🍯",
         "affinity": 3,
         "principle": "Suma dulzor de malta"
       }
@@ -1483,42 +1441,36 @@
       {
         "name": "Ensalada de pollo",
         "category": "meat",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Suma frescura"
       },
       {
         "name": "Pescado blanco al horno",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso fresco",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Neutraliza"
       },
       {
         "name": "Sándwich de pavo",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 4,
         "principle": "Acompaña sin pesar"
       },
       {
         "name": "Wrap vegetal",
         "category": "meat",
-        "emoji": "🌯",
         "affinity": 3,
         "principle": "Suma frescura"
       },
       {
         "name": "Sorbete de limón",
         "category": "dessert",
-        "emoji": "🍧",
         "affinity": 3,
         "principle": "Prolonga lo fresco"
       }
@@ -1585,44 +1537,45 @@
       {
         "name": "Salchichas con puré",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Mejillones al vapor",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso Gouda joven",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Salmón a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Schnitzel",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Tarta de manzana",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 3,
         "principle": "Eco de la fruta"
+      },
+      {
+        "name": "Empanadas con ají",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Limpia lo frito",
+        "local": true
       }
     ],
     "glass": {
@@ -1687,42 +1640,36 @@
       {
         "name": "Pastel de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Salchicha frita",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Queso Tilsit",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo curado"
       },
       {
         "name": "Pescado frito",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Limpia lo frito"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Pan de nuez",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Eco de la malta"
       }
@@ -1789,44 +1736,52 @@
       {
         "name": "Sushi variado",
         "category": "seafood",
-        "emoji": "🍣",
         "affinity": 5,
         "principle": "Limpia el paladar"
       },
       {
         "name": "Salchicha blanca",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso Emmental",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Pescado frito",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Ensalada de arenque",
         "category": "seafood",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Contrasta lo ácido"
       },
       {
         "name": "Tarta de limón",
         "category": "dessert",
-        "emoji": "🍋",
         "affinity": 3,
         "principle": "Sigue lo cítrico"
+      },
+      {
+        "name": "Chicharrón con arepa",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Corta la grasa",
+        "local": true
+      },
+      {
+        "name": "Trucha al ajillo",
+        "category": "seafood",
+        "affinity": 4,
+        "principle": "Respeta lo delicado",
+        "local": true
       }
     ],
     "glass": {
@@ -1891,44 +1846,45 @@
       {
         "name": "Codillo de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco de la corteza"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza lo tostado"
       },
       {
         "name": "Salchichas bávaras",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Trucha asada",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Strudel de manzana",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Replica lo tostado"
+      },
+      {
+        "name": "Chorizo santarrosano",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Armoniza el humo",
+        "local": true
       }
     ],
     "glass": {
@@ -1993,44 +1949,45 @@
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma humo"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Duplica el ahumado"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Jamón serrano",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Contrasta lo ahumado"
+      },
+      {
+        "name": "Chorizo santarrosano",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Armoniza el humo",
+        "local": true
       }
     ],
     "glass": {
@@ -2095,42 +2052,36 @@
       {
         "name": "Cerdo estofado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma profundidad"
       },
       {
         "name": "Ossobuco",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo gelatinoso"
       },
       {
         "name": "Queso Gouda añejo",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Refuerza lo caramelizado"
       },
       {
         "name": "Mejillones en salsa",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Salchicha de venado",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo especiado"
       },
       {
         "name": "Pudín de pan",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 4,
         "principle": "Sigue la malta"
       }
@@ -2197,44 +2148,45 @@
       {
         "name": "Tacos al pastor",
         "category": "meat",
-        "emoji": "🌮",
         "affinity": 5,
         "principle": "Eco de lo tostado"
       },
       {
         "name": "Pollo a la parrilla",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso Oaxaca",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo cremoso"
       },
       {
         "name": "Camarones al ajillo",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Enchiladas",
         "category": "meat",
-        "emoji": "🌯",
         "affinity": 4,
         "principle": "Equilibra lo especiado"
       },
       {
         "name": "Flan",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 3,
         "principle": "Refleja el caramelo"
+      },
+      {
+        "name": "Bandeja paisa",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Corta lo graso",
+        "local": true
       }
     ],
     "glass": {
@@ -2299,44 +2251,45 @@
       {
         "name": "Salchicha con mostaza",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Costillas de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo dulce"
       },
       {
         "name": "Queso Munster",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo potente"
       },
       {
         "name": "Cebolla caramelizada",
         "category": "meat",
-        "emoji": "🧅",
         "affinity": 4,
         "principle": "Sigue lo tostado"
       },
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Replica lo tostado"
+      },
+      {
+        "name": "Chorizo santarrosano",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Armoniza el humo",
+        "local": true
       }
     ],
     "glass": {
@@ -2401,42 +2354,36 @@
       {
         "name": "Salchicha de Franconia",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Acompaña lo rústico"
       },
       {
         "name": "Codillo de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Queso Obatzda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Trucha a la parrilla",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Pretzel",
         "category": "meat",
-        "emoji": "🥨",
         "affinity": 4,
         "principle": "Eco del pan"
       },
       {
         "name": "Strudel de manzana",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Suaviza el dulzor"
       }
@@ -2503,44 +2450,45 @@
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Equilibra la grasa"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo tostado"
       },
       {
         "name": "Queso Gouda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo caramelizado"
       },
       {
         "name": "Salchichas asadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Trucha ahumada",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Respeta lo suave"
       },
       {
         "name": "Strudel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Eco de la malta"
+      },
+      {
+        "name": "Morcilla con arepa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Resalta lo asado",
+        "local": true
       }
     ],
     "glass": {
@@ -2605,42 +2553,36 @@
       {
         "name": "Hamburguesa",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Salchichas a la parrilla",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso gouda ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Pizza de hongos",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Acompaña lo terroso"
       },
       {
         "name": "Anticuchos",
         "category": "meat",
-        "emoji": "🍢",
         "affinity": 4,
         "principle": "Resalta lo asado"
       },
       {
         "name": "Brownie",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Suma cacao"
       }
@@ -2707,44 +2649,45 @@
       {
         "name": "Codillo glaseado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del glaseado"
       },
       {
         "name": "Costillas ahumadas",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo dulce"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Equilibra la untuosidad"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Respeta lo maltoso"
       },
       {
         "name": "Tarta de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
+      },
+      {
+        "name": "Brevas con arequipe",
+        "category": "dessert",
+        "affinity": 4,
+        "principle": "Suma caramelo",
+        "local": true
       }
     ],
     "glass": {
@@ -2809,42 +2752,36 @@
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Tarta de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Reafirma el cacao"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Eco de la malta"
       },
       {
         "name": "Ostras ahumadas",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo salino"
       }
@@ -2911,42 +2848,36 @@
       {
         "name": "Kielbasa ahumada",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Equilibra el humo"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza lo tostado"
       },
       {
         "name": "Arenque en crema",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Contrasta lo graso"
       },
       {
         "name": "Pierogi de carne",
         "category": "meat",
-        "emoji": "🥟",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Sigue el cacao"
       }
@@ -3014,44 +2945,45 @@
       {
         "name": "Chicharrón peruano",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Bratwurst a la parrilla",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Resalta el clavo"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Envuelve la acidez"
       },
       {
         "name": "Ceviche de trucha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Refresca la acidez"
       },
       {
         "name": "Tarta de plátano",
         "category": "dessert",
-        "emoji": "🍌",
         "affinity": 4,
         "principle": "Amplifica el plátano"
       },
       {
         "name": "Strudel de manzana",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Equilibra el dulzor"
+      },
+      {
+        "name": "Chicharrón con arepa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Corta la grasa",
+        "local": true
       }
     ],
     "glass": {
@@ -3116,42 +3048,36 @@
       {
         "name": "Jamón glaseado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del clavo"
       },
       {
         "name": "Salchicha blanca",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Queso Brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Envuelve lo cremoso"
       },
       {
         "name": "Salmón con miel",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Pollo con mostaza",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Equilibra lo ácido"
       },
       {
         "name": "Strudel de manzana",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Resalta lo especiado"
       }
@@ -3218,42 +3144,36 @@
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Equilibra la grasa"
       },
       {
         "name": "Cerdo estofado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Envuelve lo cremoso"
       },
       {
         "name": "Salmón asado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Salchicha de ternera",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Pastel de banano",
         "category": "dessert",
-        "emoji": "🍌",
         "affinity": 5,
         "principle": "Amplifica el plátano"
       }
@@ -3320,42 +3240,36 @@
       {
         "name": "Fish and chips",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Corta lo frito"
       },
       {
         "name": "Pie de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salchichas con puré",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Sándwich de rosbif",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Pan pudding",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 3,
         "principle": "Sigue la malta"
       }
@@ -3422,42 +3336,36 @@
       {
         "name": "Pie de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Roast beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Cheddar maduro",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo salado"
       },
       {
         "name": "Salmón a la parrilla",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Sausage roll",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Limpia lo graso"
       },
       {
         "name": "Crumble de manzana",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 3,
         "principle": "Sigue lo tostado"
       }
@@ -3524,42 +3432,36 @@
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Roast beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Acompaña el tostado"
       },
       {
         "name": "Cheddar curado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo salado"
       },
       {
         "name": "Salmón escalfado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pie de cordero",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Sticky toffee pudding",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 4,
         "principle": "Sigue el caramelo"
       }
@@ -3626,44 +3528,45 @@
       {
         "name": "Ensalada de pollo",
         "category": "meat",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Suma frescura"
       },
       {
         "name": "Pescado al horno",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Gambas al ajillo",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Limpia el aceite"
       },
       {
         "name": "Pollo al limón",
         "category": "meat",
-        "emoji": "🍋",
         "affinity": 4,
         "principle": "Eco cítrico"
       },
       {
         "name": "Tarta de limón",
         "category": "dessert",
-        "emoji": "🍋",
         "affinity": 3,
         "principle": "Sigue lo cítrico"
+      },
+      {
+        "name": "Arepa con quesito",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -3728,42 +3631,36 @@
       {
         "name": "Gambas a la parrilla",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 5,
         "principle": "Limpia la mantequilla"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Fish and chips",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Salchichas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Pavlova",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 3,
         "principle": "Contrasta lo dulce"
       }
@@ -3830,42 +3727,36 @@
       {
         "name": "Curry de pollo",
         "category": "meat",
-        "emoji": "🍛",
         "affinity": 5,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Roast beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso Stilton",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Camarones al curry",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Equilibra el picor"
       },
       {
         "name": "Samosas",
         "category": "meat",
-        "emoji": "🥟",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Pastel de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 3,
         "principle": "Refleja las especias"
       }
@@ -3932,44 +3823,45 @@
       {
         "name": "Estofado de cordero",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Acompaña lo guisado"
       },
       {
         "name": "Salchichas con puré",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Pie de pollo",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Sigue lo sustancioso"
       },
       {
         "name": "Pescado ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pudín de pan",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 4,
         "principle": "Refleja el caramelo"
+      },
+      {
+        "name": "Mazamorra con panela",
+        "category": "dessert",
+        "affinity": 4,
+        "principle": "Suma dulzor de grano",
+        "local": true
       }
     ],
     "glass": {
@@ -4034,44 +3926,45 @@
       {
         "name": "Salchichas con puré",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Eco del caramelo"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo salado"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Costillas de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo dulce"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Refleja las nueces"
+      },
+      {
+        "name": "Sancocho de gallina",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Sigue lo guisado",
+        "local": true
       }
     ],
     "glass": {
@@ -4136,42 +4029,36 @@
       {
         "name": "Costillas guisadas",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Queso Stilton",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Pie de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       }
@@ -4238,42 +4125,36 @@
       {
         "name": "Haggis",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Pastel de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Suma maltosidad"
       },
       {
         "name": "Cheddar escocés",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Salchicha Lorne",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Shortbread",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 4,
         "principle": "Eco de la malta"
       }
@@ -4340,42 +4221,36 @@
       {
         "name": "Pastel de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma maltosidad"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Kippers",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Tarta de toffee",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 4,
         "principle": "Refleja el caramelo"
       }
@@ -4442,42 +4317,36 @@
       {
         "name": "Salmón a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Resalta lo graso"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma maltosidad"
       },
       {
         "name": "Cheddar escocés",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salchichas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pastel de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Cranachan",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 4,
         "principle": "Suma dulzor"
       }
@@ -4544,44 +4413,45 @@
       {
         "name": "Irish stew",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Acompaña lo guisado"
       },
       {
         "name": "Corned beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Cheddar irlandés",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Fish and chips",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Colcannon",
         "category": "meat",
-        "emoji": "🥔",
         "affinity": 3,
         "principle": "Suma suavidad"
       },
       {
         "name": "Soda bread",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Eco de la malta"
+      },
+      {
+        "name": "Bandeja paisa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Corta lo graso",
+        "local": true
       }
     ],
     "glass": {
@@ -4645,44 +4515,45 @@
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 5,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Guiso irlandés",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo guisado"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza lo ahumado"
       },
       {
         "name": "Corned beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Helado de vainilla",
         "category": "dessert",
-        "emoji": "🍨",
         "affinity": 4,
         "principle": "Suaviza el tostado"
+      },
+      {
+        "name": "Morcilla con arepa",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Resalta lo asado",
+        "local": true
       }
     ],
     "glass": {
@@ -4747,42 +4618,36 @@
       {
         "name": "Cordero guisado",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Suma profundidad"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Costillas de res",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Tarta de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       }
@@ -4848,44 +4713,45 @@
       {
         "name": "Brownie con helado",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       },
       {
         "name": "Tiramisú",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 5,
         "principle": "Eco del café"
       },
       {
         "name": "Queso mascarpone",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Suma cremosidad"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 3,
         "principle": "Contrasta lo ahumado"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Flan de café",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja el café"
+      },
+      {
+        "name": "Buñuelos con natilla",
+        "category": "dessert",
+        "affinity": 4,
+        "principle": "Replica el caramelo",
+        "local": true
       }
     ],
     "glass": {
@@ -4950,44 +4816,45 @@
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma tostado"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo guisado"
       },
       {
         "name": "Queso cheddar ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Galleta de avena",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 4,
         "principle": "Replica la avena"
       },
       {
         "name": "Brownie",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
+      },
+      {
+        "name": "Morcilla con arepa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Resalta lo asado",
+        "local": true
       }
     ],
     "glass": {
@@ -5052,42 +4919,36 @@
       {
         "name": "Cerdo jerk",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Equilibra el picor"
       },
       {
         "name": "Plátano maduro frito",
         "category": "dessert",
-        "emoji": "🍌",
         "affinity": 4,
         "principle": "Replica lo dulce"
       },
       {
         "name": "Queso crema",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Suma cremosidad"
       },
       {
         "name": "Camarones criollos",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Costillas glaseadas",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Flan de coco",
         "category": "dessert",
-        "emoji": "🥥",
         "affinity": 5,
         "principle": "Refleja lo tropical"
       }
@@ -5154,42 +5015,36 @@
       {
         "name": "Cabrito al horno",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Equilibra lo intenso"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue el tostado"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Chorizo a la parrilla",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Chocolate amargo",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Duplica el cacao"
       }
@@ -5256,42 +5111,36 @@
       {
         "name": "Roast beef",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma maltosidad"
       },
       {
         "name": "Queso Stilton",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Sticky toffee pudding",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja el caramelo"
       }
@@ -5358,42 +5207,36 @@
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso Stilton",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Pie de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Pudín de frutas",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja la fruta seca"
       }
@@ -5460,42 +5303,36 @@
       {
         "name": "Venado asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma profundidad"
       },
       {
         "name": "Haggis",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Cordero estofado",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Sigue lo guisado"
       },
       {
         "name": "Cranachan",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 5,
         "principle": "Refleja el dulzor"
       }
@@ -5562,42 +5399,36 @@
       {
         "name": "Queso Stilton",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Suma untuosidad"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Ostras ahumadas",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo ahumado"
       },
       {
         "name": "Sticky toffee pudding",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja el caramelo"
       }
@@ -5664,44 +5495,52 @@
       {
         "name": "Hamburguesa de pollo",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Acompaña sin tapar"
       },
       {
         "name": "Ensalada Cobb",
         "category": "meat",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Queso monterey jack",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Suave contraste"
       },
       {
         "name": "Tacos de pescado",
         "category": "seafood",
-        "emoji": "🌮",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Pizza margarita",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Equilibra lo cremoso"
       },
       {
         "name": "Tarta de frutas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Sigue lo suave"
+      },
+      {
+        "name": "Empanadas con ají",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Limpia lo frito",
+        "local": true
+      },
+      {
+        "name": "Arepa con quesito",
+        "category": "cheese",
+        "affinity": 5,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -5766,42 +5605,36 @@
       {
         "name": "Tacos de pescado",
         "category": "seafood",
-        "emoji": "🌮",
         "affinity": 5,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Hamburguesa con queso",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo curado"
       },
       {
         "name": "Pollo a la parrilla",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Pizza",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Equilibra lo cremoso"
       },
       {
         "name": "Tarta de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 3,
         "principle": "Sigue lo especiado"
       }
@@ -5868,44 +5701,45 @@
       {
         "name": "Hamburguesa BBQ",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 5,
         "principle": "Eco del caramelo"
       },
       {
         "name": "Pollo BBQ",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma dulzor"
       },
       {
         "name": "Pizza de pepperoni",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pastel de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 3,
         "principle": "Sigue lo especiado"
+      },
+      {
+        "name": "Bandeja paisa",
+        "category": "meat",
+        "affinity": 5,
+        "principle": "Corta lo graso",
+        "local": true
       }
     ],
     "glass": {
@@ -5970,44 +5804,45 @@
       {
         "name": "Cioppino",
         "category": "seafood",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Equilibra lo ácido"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso asiago",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón a la parrilla",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Pizza de salchicha",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Limpia la grasa"
       },
       {
         "name": "Tarta de manzana",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 3,
         "principle": "Suma caramelo"
+      },
+      {
+        "name": "Chicharrón con arepa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Corta la grasa",
+        "local": true
       }
     ],
     "glass": {
@@ -6072,44 +5907,45 @@
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Hamburguesa con tocineta",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Queso gouda ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Salmón con salsa teriyaki",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Chili con carne",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Brownie con nueces",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Suma cacao"
+      },
+      {
+        "name": "Bandeja paisa",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Corta lo graso",
+        "local": true
       }
     ],
     "glass": {
@@ -6174,42 +6010,36 @@
       {
         "name": "Brisket ahumado",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 5,
         "principle": "Suma humo"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Queso gouda ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Hamburguesa de res",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Acompaña el tostado"
       },
       {
         "name": "Brownie",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       }
@@ -6277,42 +6107,36 @@
       {
         "name": "Brownie de chocolate amargo",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Neutraliza el dulzor"
       },
       {
         "name": "Cheddar curado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Corta la cremosidad"
       },
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🥘",
         "affinity": 4,
         "principle": "Acompaña el tueste"
       },
       {
         "name": "Ostiones frescos",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta el tostado"
       },
       {
         "name": "Helado de vainilla",
         "category": "dessert",
-        "emoji": "🍨",
         "affinity": 4,
         "principle": "Suaviza el tostado"
       }
@@ -6379,42 +6203,36 @@
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Duplica el cacao"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Costillas ahumadas",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Cordero braseado",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Helado de vainilla",
         "category": "dessert",
-        "emoji": "🍨",
         "affinity": 5,
         "principle": "Suaviza lo tostado"
       }
@@ -6482,42 +6300,36 @@
       {
         "name": "Hamburguesa con cheddar",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Salmón a la parrilla",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Resalta cítricos"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta el amargor"
       },
       {
         "name": "Camarones al ajillo",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 5,
         "principle": "Limpia la mantequilla"
       },
       {
         "name": "Tarta de limón",
         "category": "dessert",
-        "emoji": "🍋",
         "affinity": 3,
         "principle": "Replica el cítrico"
       },
       {
         "name": "Lomo saltado",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Equilibra el umami"
       }
@@ -6584,42 +6396,36 @@
       {
         "name": "Curry tailandés",
         "category": "seafood",
-        "emoji": "🍛",
         "affinity": 5,
         "principle": "Suma frescura"
       },
       {
         "name": "Mejillones al vino blanco",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Pollo al curry",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Rollitos vietnamitas",
         "category": "meat",
-        "emoji": "🌯",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Tarta de mango",
         "category": "dessert",
-        "emoji": "🥭",
         "affinity": 3,
         "principle": "Sigue lo tropical"
       }
@@ -6686,42 +6492,36 @@
       {
         "name": "Costillas picantes",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Hamburguesa BBQ",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Queso cheddar ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Camarones a la diabla",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Equilibra el picor"
       },
       {
         "name": "Chorizo a la parrilla",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Brownie con café",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 3,
         "principle": "Contraste amargo"
       }
@@ -6788,42 +6588,36 @@
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Suma tostado"
       },
       {
         "name": "Hamburguesa BBQ",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Eco del caramelo"
       },
       {
         "name": "Queso gouda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo tostado"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma dulzor"
       },
       {
         "name": "Chili con carne",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Pastel de nueces",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Refleja los frutos secos"
       }
@@ -6890,42 +6684,36 @@
       {
         "name": "Pizza pepperoni",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Hamburguesa con queso",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Acompaña lo graso"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Camarones BBQ",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Equilibra lo dulce"
       },
       {
         "name": "Alitas picantes",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Enfría el picor"
       },
       {
         "name": "Pastel de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 3,
         "principle": "Sigue lo especiado"
       }
@@ -6992,42 +6780,36 @@
       {
         "name": "Sándwich de pastrami",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 5,
         "principle": "Eco del centeno"
       },
       {
         "name": "Salchichas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso suizo",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza lo especiado"
       },
       {
         "name": "Alitas picantes",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Enfría el picor"
       },
       {
         "name": "Pan de centeno con miel",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Sigue el grano"
       }
@@ -7094,42 +6876,36 @@
       {
         "name": "Ceviche de camarón",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 5,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Tacos de pescado",
         "category": "seafood",
-        "emoji": "🌮",
         "affinity": 5,
         "principle": "Suma frescura"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Ensalada de pollo",
         "category": "meat",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Acompaña lo ligero"
       },
       {
         "name": "Pad thai",
         "category": "seafood",
-        "emoji": "🍜",
         "affinity": 4,
         "principle": "Eco del cítrico"
       },
       {
         "name": "Tarta de naranja",
         "category": "dessert",
-        "emoji": "🍊",
         "affinity": 3,
         "principle": "Sigue lo cítrico"
       }
@@ -7196,42 +6972,36 @@
       {
         "name": "Hamburguesa de cordero",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Alitas picantes",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Enfría el picor"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Pad thai",
         "category": "seafood",
-        "emoji": "🍜",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Pollo al curry",
         "category": "meat",
-        "emoji": "🍛",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Pastel de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 4,
         "principle": "Sigue lo especiado"
       }
@@ -7298,42 +7068,36 @@
       {
         "name": "Costillas de res",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Hamburguesa de res",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso cheddar añejo",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Chorizo asado",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Refleja el caramelo"
       }
@@ -7400,42 +7164,36 @@
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue el caramelo"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Tarta de nueces pecanas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Refleja el caramelo"
       }
@@ -7502,42 +7260,36 @@
       {
         "name": "Gouda envejecido",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta el caramelo"
       },
       {
         "name": "Cerdo con manzana",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo dulce"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Suma untuosidad"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Pan pudding",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja el pan"
       }
@@ -7604,42 +7356,36 @@
       {
         "name": "Ensalada de camarones",
         "category": "seafood",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Limpia lo salino"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Ensalada de frutas",
         "category": "dessert",
-        "emoji": "🍓",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Sorbete de frambuesa",
         "category": "dessert",
-        "emoji": "🍧",
         "affinity": 4,
         "principle": "Prolonga lo ácido"
       }
@@ -7706,42 +7452,36 @@
       {
         "name": "Pato con cerezas",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso gouda envejecido",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo salado"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma acidez"
       },
       {
         "name": "Ensalada de remolacha",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Eco del vinagre"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Tarta de cerezas",
         "category": "dessert",
-        "emoji": "🍒",
         "affinity": 5,
         "principle": "Replica la fruta"
       }
@@ -7808,42 +7548,36 @@
       {
         "name": "Carbonnade flamenco",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Eco agridulce"
       },
       {
         "name": "Pato con ciruelas",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Replica la fruta"
       },
       {
         "name": "Queso Gouda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta el caramelo"
       },
       {
         "name": "Arenque ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Contrasta lo graso"
       },
       {
         "name": "Pizza de jamón y higos",
         "category": "cheese",
-        "emoji": "🍕",
         "affinity": 4,
         "principle": "Suma dulzor"
       },
       {
         "name": "Tarta de ciruela",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Replica la fruta"
       }
@@ -7910,42 +7644,36 @@
       {
         "name": "Moules-frites",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 5,
         "principle": "Limpia lo graso"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Eco de lo ácido"
       },
       {
         "name": "Ensalada de endivias",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma acidez"
       },
       {
         "name": "Salchicha belga",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 3,
         "principle": "Corta lo graso"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Tarta de manzana",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 3,
         "principle": "Sigue lo ácido"
       }
@@ -8012,42 +7740,36 @@
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Limpia lo graso"
       },
       {
         "name": "Jamón serrano",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Ensalada de mariscos",
         "category": "seafood",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Corta la untuosidad"
       },
       {
         "name": "Tarta de frutas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Sigue la fruta"
       }
@@ -8113,42 +7835,36 @@
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 5,
         "principle": "Corta la untuosidad"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Ensalada de frutos rojos",
         "category": "dessert",
-        "emoji": "🍓",
         "affinity": 4,
         "principle": "Replica la fruta"
       },
       {
         "name": "Pato con cerezas",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Salmón",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma acidez"
       },
       {
         "name": "Chocolate amargo",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Contrasta lo ácido"
       }
@@ -8215,44 +7931,52 @@
       {
         "name": "Mejillones al vino",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 5,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Ensalada de pollo",
         "category": "meat",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Ceviche",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Eco de lo cítrico"
       },
       {
         "name": "Cuscús con verduras",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 3,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Tarta de naranja",
         "category": "dessert",
-        "emoji": "🍊",
         "affinity": 4,
         "principle": "Sigue lo cítrico"
+      },
+      {
+        "name": "Bocadillo con queso",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Contrasta lo salado",
+        "local": true
+      },
+      {
+        "name": "Trucha al ajillo",
+        "category": "seafood",
+        "affinity": 5,
+        "principle": "Respeta lo delicado",
+        "local": true
       }
     ],
     "glass": {
@@ -8317,44 +8041,45 @@
       {
         "name": "Waterzooi",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Acompaña lo cremoso"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso Chimay",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salmón al horno",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma suavidad"
       },
       {
         "name": "Croquetas",
         "category": "meat",
-        "emoji": "🥔",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Waffle belga",
         "category": "dessert",
-        "emoji": "🧇",
         "affinity": 3,
         "principle": "Suma dulzor"
+      },
+      {
+        "name": "Arepa con quesito",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -8419,44 +8144,45 @@
       {
         "name": "Cassoulet",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Suma tostado"
       },
       {
         "name": "Queso Maroilles",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo potente"
       },
       {
         "name": "Salmón",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Respeta lo suave"
       },
       {
         "name": "Quiche Lorraine",
         "category": "cheese",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Tarta Tatin",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 4,
         "principle": "Replica el caramelo"
+      },
+      {
+        "name": "Sancocho de gallina",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Sigue lo guisado",
+        "local": true
       }
     ],
     "glass": {
@@ -8521,44 +8247,45 @@
       {
         "name": "Pollo a la crema",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso Gouda joven",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Croquetas de jamón",
         "category": "meat",
-        "emoji": "🥔",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Tarta de pera",
         "category": "dessert",
-        "emoji": "🍐",
         "affinity": 3,
         "principle": "Replica la fruta"
+      },
+      {
+        "name": "Pandebono",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Acompaña el pan",
+        "local": true
       }
     ],
     "glass": {
@@ -8623,44 +8350,59 @@
       {
         "name": "Ensalada de cabra",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Eco de las hierbas"
       },
       {
         "name": "Pollo a las hierbas",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Resalta lo especiado"
       },
       {
         "name": "Moules marinière",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Salmón a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Quiche",
         "category": "cheese",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Tarta de ruibarbo",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Replica lo ácido"
+      },
+      {
+        "name": "Sancocho de gallina",
+        "category": "meat",
+        "affinity": 4,
+        "principle": "Sigue lo guisado",
+        "local": true
+      },
+      {
+        "name": "Trucha al ajillo",
+        "category": "seafood",
+        "affinity": 4,
+        "principle": "Respeta lo delicado",
+        "local": true
+      },
+      {
+        "name": "Cazuela de mariscos",
+        "category": "seafood",
+        "affinity": 5,
+        "principle": "Acompaña lo cremoso",
+        "local": true
       }
     ],
     "glass": {
@@ -8725,42 +8467,36 @@
       {
         "name": "Mejillones al curry",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 5,
         "principle": "Equilibra lo especiado"
       },
       {
         "name": "Sushi",
         "category": "seafood",
-        "emoji": "🍣",
         "affinity": 4,
         "principle": "Limpia el paladar"
       },
       {
         "name": "Queso Brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Pollo al limón",
         "category": "meat",
-        "emoji": "🍋",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Ceviche",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Respeta lo cítrico"
       },
       {
         "name": "Tarta de pera",
         "category": "dessert",
-        "emoji": "🍐",
         "affinity": 3,
         "principle": "Replica la fruta"
       }
@@ -8827,42 +8563,36 @@
       {
         "name": "Pollo frito",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Corta lo frito"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Respeta lo delicado"
       },
       {
         "name": "Queso Trapense",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Salchichas belgas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Pescado a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Pan de especias",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Eco de lo especiado"
       }
@@ -8929,44 +8659,45 @@
       {
         "name": "Carbonnade flamenco",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Eco de lo dulce"
       },
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Queso Chimay",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contraste suave"
       },
       {
         "name": "Salchichas belgas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Pudín de pan",
         "category": "dessert",
-        "emoji": "🍮",
         "affinity": 5,
         "principle": "Refleja la fruta seca"
+      },
+      {
+        "name": "Buñuelos con natilla",
+        "category": "dessert",
+        "affinity": 4,
+        "principle": "Replica el caramelo",
+        "local": true
       }
     ],
     "glass": {
@@ -9031,42 +8762,36 @@
       {
         "name": "Pollo a la naranja",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Eco cítrico"
       },
       {
         "name": "Mejillones al curry",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Equilibra lo especiado"
       },
       {
         "name": "Queso Brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Salmón al horno",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Cerdo en salsa dulce",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Equilibra lo dulce"
       },
       {
         "name": "Tarta de limón",
         "category": "dessert",
-        "emoji": "🍋",
         "affinity": 3,
         "principle": "Sigue lo cítrico"
       }
@@ -9133,44 +8858,45 @@
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Suma untuosidad"
       },
       {
         "name": "Chocolate negro",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Refuerza lo cacao"
       },
       {
         "name": "Pastel de higos",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Replica la fruta"
+      },
+      {
+        "name": "Brevas con arequipe",
+        "category": "dessert",
+        "affinity": 5,
+        "principle": "Suma caramelo",
+        "local": true
       }
     ],
     "glass": {
@@ -9235,42 +8961,36 @@
       {
         "name": "Ceviche de pescado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Replica lo salino"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 5,
         "principle": "Refuerza la sal"
       },
       {
         "name": "Ensalada de pepino",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Queso feta",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Eco de lo salado"
       },
       {
         "name": "Tacos de pescado",
         "category": "seafood",
-        "emoji": "🌮",
         "affinity": 4,
         "principle": "Refresca lo frito"
       },
       {
         "name": "Sorbete de limón",
         "category": "dessert",
-        "emoji": "🍧",
         "affinity": 4,
         "principle": "Prolonga lo cítrico"
       }
@@ -9337,42 +9057,36 @@
       {
         "name": "Costillas de cerdo",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del glaseado"
       },
       {
         "name": "Pollo frito",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Corta lo frito"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Bagre frito",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Limpia lo frito"
       },
       {
         "name": "Sándwich Hot Brown",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 4,
         "principle": "Equilibra lo cremoso"
       },
       {
         "name": "Pastel de nuez con bourbon",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Replica el caramelo"
       }
@@ -9439,42 +9153,36 @@
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Arenque en escabeche",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Eco de lo ácido"
       },
       {
         "name": "Jamón ahumado",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Pan de centeno con mantequilla",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Acompaña el grano"
       }
@@ -9541,42 +9249,36 @@
       {
         "name": "Estofado de res",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Eco del caramelo"
       },
       {
         "name": "Pie de carne",
         "category": "meat",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Acompaña lo sustancioso"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Arenque ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Contrasta lo ahumado"
       },
       {
         "name": "Salchichas con puré",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma suavidad"
       },
       {
         "name": "Pastel de ciruela",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Replica la fruta"
       }
@@ -9643,42 +9345,36 @@
       {
         "name": "Trucha ahumada",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Salchicha polaca",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Queso oscypek",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Ensalada de papa",
         "category": "meat",
-        "emoji": "🥔",
         "affinity": 3,
         "principle": "Acompaña lo ligero"
       },
       {
         "name": "Pierogi",
         "category": "meat",
-        "emoji": "🥟",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Pan de centeno",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 3,
         "principle": "Eco del grano"
       }
@@ -9745,42 +9441,36 @@
       {
         "name": "Pollo frito",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 5,
         "principle": "Corta lo frito"
       },
       {
         "name": "Salchicha asada",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Bagre frito",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Limpia lo frito"
       },
       {
         "name": "Hamburguesa",
         "category": "meat",
-        "emoji": "🍔",
         "affinity": 4,
         "principle": "Corta la grasa"
       },
       {
         "name": "Pastel de maíz",
         "category": "dessert",
-        "emoji": "🌽",
         "affinity": 3,
         "principle": "Eco del grano"
       }
@@ -9847,42 +9537,36 @@
       {
         "name": "Chili con carne",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 5,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Eco del tostado"
       },
       {
         "name": "Queso cheddar",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo curado"
       },
       {
         "name": "Ostras",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 3,
         "principle": "Contrasta lo salino"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Suma humo"
       },
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Suma cacao"
       }
@@ -9949,42 +9633,36 @@
       {
         "name": "Sándwich de pastrami",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 5,
         "principle": "Eco del centeno"
       },
       {
         "name": "Salchicha blanca",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Queso Emmental",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo nuez"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza lo especiado"
       },
       {
         "name": "Pierogi",
         "category": "meat",
-        "emoji": "🥟",
         "affinity": 3,
         "principle": "Suma sustancia"
       },
       {
         "name": "Pan de especias",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 4,
         "principle": "Eco de lo especiado"
       }
@@ -10051,42 +9729,36 @@
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 5,
         "principle": "Contrasta lo ahumado"
       },
       {
         "name": "Pan de centeno",
         "category": "dessert",
-        "emoji": "🍞",
         "affinity": 4,
         "principle": "Eco del centeno"
       },
       {
         "name": "Queso fresco",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Suma suavidad"
       },
       {
         "name": "Carne de reno",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Acompaña lo rústico"
       },
       {
         "name": "Arenque",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Contrasta lo graso"
       },
       {
         "name": "Pastel de bayas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 4,
         "principle": "Replica lo dulce"
       }
@@ -10144,42 +9816,36 @@
       {
         "name": "Ceviche",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Queso de cabra",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Eco de lo funky"
       },
       {
         "name": "Pollo a las hierbas",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Suma rusticidad"
       },
       {
         "name": "Ensalada de mariscos",
         "category": "seafood",
-        "emoji": "🥗",
         "affinity": 4,
         "principle": "Suma frescura"
       },
       {
         "name": "Jamón serrano",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Tarta de frutas",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Sigue la fruta"
       }
@@ -10237,42 +9903,36 @@
       {
         "name": "Ensalada de cabra",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Corta lo cremoso"
       },
       {
         "name": "Mejillones",
         "category": "seafood",
-        "emoji": "🦪",
         "affinity": 4,
         "principle": "Limpia lo graso"
       },
       {
         "name": "Pato con cerezas",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Cerdo agridulce",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue lo ácido"
       },
       {
         "name": "Tarta de frutos rojos",
         "category": "dessert",
-        "emoji": "🍓",
         "affinity": 4,
         "principle": "Replica la fruta"
       }
@@ -10330,42 +9990,36 @@
       {
         "name": "Pato con frambuesa",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 5,
         "principle": "Corta la grasa"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Foie gras",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 4,
         "principle": "Corta la untuosidad"
       },
       {
         "name": "Ensalada de frutos rojos",
         "category": "dessert",
-        "emoji": "🍓",
         "affinity": 4,
         "principle": "Replica la fruta"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma acidez"
       },
       {
         "name": "Chocolate amargo",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 4,
         "principle": "Contrasta lo ácido"
       }
@@ -10423,44 +10077,45 @@
       {
         "name": "Ensalada con frutos rojos",
         "category": "cheese",
-        "emoji": "🥗",
         "affinity": 5,
         "principle": "Replica la fruta"
       },
       {
         "name": "Pollo con cerezas",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Eco de lo dulce"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Salmón con cítricos",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Resalta lo cítrico"
       },
       {
         "name": "Cerdo con manzana",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Sigue lo frutal"
       },
       {
         "name": "Cheesecake de fruta",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 5,
         "principle": "Replica la fruta"
+      },
+      {
+        "name": "Bocadillo con queso",
+        "category": "cheese",
+        "affinity": 4,
+        "principle": "Contrasta lo salado",
+        "local": true
       }
     ],
     "glass": {
@@ -10516,42 +10171,36 @@
       {
         "name": "Cerdo con manzana",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco de lo especiado"
       },
       {
         "name": "Pavo asado",
         "category": "meat",
-        "emoji": "🦃",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Queso brie",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma dulzor"
       },
       {
         "name": "Pastel de manzana",
         "category": "dessert",
-        "emoji": "🍎",
         "affinity": 5,
         "principle": "Replica fruta y canela"
       },
       {
         "name": "Pan de jengibre",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 4,
         "principle": "Eco de las especias"
       }
@@ -10609,42 +10258,36 @@
       {
         "name": "Cheesecake de frutos rojos",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 5,
         "principle": "Replica la fruta"
       },
       {
         "name": "Waffles con fruta",
         "category": "dessert",
-        "emoji": "🧇",
         "affinity": 4,
         "principle": "Suma dulzor"
       },
       {
         "name": "Queso mascarpone",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo cremoso"
       },
       {
         "name": "Ensalada de frutas",
         "category": "dessert",
-        "emoji": "🍓",
         "affinity": 4,
         "principle": "Eco de la fruta"
       },
       {
         "name": "Pato con cerezas",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 3,
         "principle": "Sigue la fruta"
       },
       {
         "name": "Salmón glaseado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma dulzor"
       }
@@ -10702,42 +10345,36 @@
       {
         "name": "Chile relleno",
         "category": "cheese",
-        "emoji": "🌶️",
         "affinity": 5,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Pollo al curry",
         "category": "meat",
-        "emoji": "🍛",
         "affinity": 4,
         "principle": "Eco de las especias"
       },
       {
         "name": "Queso con hierbas",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo herbal"
       },
       {
         "name": "Salmón con eneldo",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suma frescura"
       },
       {
         "name": "Cordero con romero",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Eco de las hierbas"
       },
       {
         "name": "Pastel de zanahoria",
         "category": "dessert",
-        "emoji": "🥕",
         "affinity": 4,
         "principle": "Replica las especias"
       }
@@ -10798,42 +10435,36 @@
       {
         "name": "Pavo asado",
         "category": "meat",
-        "emoji": "🦃",
         "affinity": 5,
         "principle": "Eco del relleno"
       },
       {
         "name": "Cerdo con manzana",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma lo especiado"
       },
       {
         "name": "Queso cheddar con manzana",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo dulce"
       },
       {
         "name": "Salmón con arce",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Sopa de calabaza",
         "category": "cheese",
-        "emoji": "🎃",
         "affinity": 5,
         "principle": "Eco de la calabaza"
       },
       {
         "name": "Pastel de calabaza",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 5,
         "principle": "Replica lo especiado"
       }
@@ -10894,42 +10525,36 @@
       {
         "name": "Jamón glaseado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del glaseado"
       },
       {
         "name": "Pavo con relleno",
         "category": "meat",
-        "emoji": "🦃",
         "affinity": 4,
         "principle": "Acompaña lo especiado"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Salmón al horno",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Suave contraste"
       },
       {
         "name": "Pastel de ron",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 5,
         "principle": "Replica lo festivo"
       },
       {
         "name": "Pan de jengibre",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 5,
         "principle": "Eco de las especias"
       }
@@ -10987,42 +10612,36 @@
       {
         "name": "Pan de centeno con jamón",
         "category": "meat",
-        "emoji": "🥪",
         "affinity": 5,
         "principle": "Eco del grano"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Acompaña lo suave"
       },
       {
         "name": "Queso suizo",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo nuez"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma lo ahumado"
       },
       {
         "name": "Estofado con cebada",
         "category": "meat",
-        "emoji": "🍲",
         "affinity": 4,
         "principle": "Sigue el grano"
       },
       {
         "name": "Galletas de avena",
         "category": "dessert",
-        "emoji": "🍪",
         "affinity": 4,
         "principle": "Replica la avena"
       }
@@ -11080,44 +10699,45 @@
       {
         "name": "Cerdo glaseado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del glaseado"
       },
       {
         "name": "Jamón con miel",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Queso curado con miel",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Salmón con maple",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Suma dulzor"
       },
       {
         "name": "Pollo teriyaki",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 4,
         "principle": "Acompaña lo dulce"
       },
       {
         "name": "Tarta de miel",
         "category": "dessert",
-        "emoji": "🍯",
         "affinity": 4,
         "principle": "Replica la miel"
+      },
+      {
+        "name": "Mazamorra con panela",
+        "category": "dessert",
+        "affinity": 4,
+        "principle": "Suma dulzor de grano",
+        "local": true
       }
     ],
     "glass": {
@@ -11173,42 +10793,36 @@
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma humo"
       },
       {
         "name": "Salchichas ahumadas",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 5,
         "principle": "Duplica el ahumado"
       },
       {
         "name": "Queso ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 5,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Salmón ahumado",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 4,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Jamón serrano",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Equilibra lo salado"
       },
       {
         "name": "Pastel de nuez",
         "category": "dessert",
-        "emoji": "🥧",
         "affinity": 3,
         "principle": "Contrasta lo ahumado"
       }
@@ -11266,42 +10880,36 @@
       {
         "name": "Pulled pork",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Suma humo"
       },
       {
         "name": "Quesadilla de chipotle",
         "category": "cheese",
-        "emoji": "🌮",
         "affinity": 4,
         "principle": "Acompaña lo picante"
       },
       {
         "name": "Queso gouda ahumado",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Refuerza el humo"
       },
       {
         "name": "Camarones ahumados",
         "category": "seafood",
-        "emoji": "🦐",
         "affinity": 4,
         "principle": "Armoniza el humo"
       },
       {
         "name": "Chorizo parrillero",
         "category": "meat",
-        "emoji": "🌭",
         "affinity": 4,
         "principle": "Corta lo graso"
       },
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 3,
         "principle": "Contrasta el humo"
       }
@@ -11359,42 +10967,36 @@
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Cordero asado",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 4,
         "principle": "Suma profundidad"
       },
       {
         "name": "Queso gouda",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Resalta lo caramelizado"
       },
       {
         "name": "Pato asado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Salmón en tabla de cedro",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Eco de la madera"
       },
       {
         "name": "Pastel de vainilla",
         "category": "dessert",
-        "emoji": "🍰",
         "affinity": 4,
         "principle": "Replica la vainilla"
       }
@@ -11452,42 +11054,36 @@
       {
         "name": "Bife con salsa de whisky",
         "category": "meat",
-        "emoji": "🥩",
         "affinity": 5,
         "principle": "Eco del alcohol"
       },
       {
         "name": "Costillas BBQ",
         "category": "meat",
-        "emoji": "🍖",
         "affinity": 5,
         "principle": "Eco del tostado"
       },
       {
         "name": "Queso azul",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Contrasta lo salado"
       },
       {
         "name": "Pato confitado",
         "category": "meat",
-        "emoji": "🦆",
         "affinity": 4,
         "principle": "Equilibra lo graso"
       },
       {
         "name": "Salmón con bourbon",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sigue lo dulce"
       },
       {
         "name": "Pastel de chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 5,
         "principle": "Suma cacao"
       }
@@ -11545,42 +11141,36 @@
       {
         "name": "Tabla de quesos",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pescado a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Charcutería",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Sugerencia general"
       },
       {
         "name": "Frutas con queso",
         "category": "dessert",
-        "emoji": "🍇",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 3,
         "principle": "Sugerencia general"
       }
@@ -11638,42 +11228,36 @@
       {
         "name": "Tabla de quesos",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 4,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pescado a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Charcutería",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 4,
         "principle": "Sugerencia general"
       },
       {
         "name": "Frutas con queso",
         "category": "dessert",
-        "emoji": "🍇",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 3,
         "principle": "Sugerencia general"
       }
@@ -11731,42 +11315,36 @@
       {
         "name": "Tabla de quesos",
         "category": "cheese",
-        "emoji": "🧀",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pollo asado",
         "category": "meat",
-        "emoji": "🍗",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Pescado a la plancha",
         "category": "seafood",
-        "emoji": "🐟",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Charcutería",
         "category": "meat",
-        "emoji": "🥓",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Frutas con queso",
         "category": "dessert",
-        "emoji": "🍇",
         "affinity": 3,
         "principle": "Sugerencia general"
       },
       {
         "name": "Chocolate",
         "category": "dessert",
-        "emoji": "🍫",
         "affinity": 3,
         "principle": "Sugerencia general"
       }

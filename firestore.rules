@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /feedback/{id} {
+      allow create: if isValidSubmission();
+      allow read, update, delete: if false;
+    }
+  }
+}
+
+function isValidSubmission() {
+  let d = request.resource.data;
+  return d.keys().hasOnly(['message', 'type', 'page', 'createdAt', 'openedAt', 'honeypot'])
+    && d.message is string
+    && d.message.size() >= 5
+    && d.message.size() <= 1000
+    && d.type in ['comment', 'suggestion', 'recommendation']
+    && d.page is string
+    && d.page.size() > 0
+    && d.page.size() <= 200
+    && d.honeypot is string
+    && d.honeypot.size() == 0
+    && d.openedAt is timestamp
+    && request.time > d.openedAt + duration.value(3, 's')
+    && d.createdAt == request.time;
+}

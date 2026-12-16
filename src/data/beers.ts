@@ -1,4 +1,5 @@
-import type { Beer, DishCategory, Guide, SuggestedDish } from '../types/beer'
+import { dishType, STAR_PRINCIPLE } from '../lib/pairing'
+import type { Beer, DishFilter, Guide, SuggestedDish } from '../types/beer'
 import rawBeers2015 from './beers-2015.json'
 import rawBeers2021 from './beers-2021.json'
 
@@ -62,11 +63,15 @@ export interface FoodMatch {
   score: number
 }
 
-const CATEGORY_FALLBACK_EMOJI: Record<DishCategory, string> = {
-  meat: '🥩',
-  cheese: '🧀',
-  dessert: '🍰',
-  seafood: '🦐',
+/** Whether a dish passes the type / local filter. */
+function matchesFilter(dish: SuggestedDish, filter: DishFilter): boolean {
+  return filter === 'local' ? dish.local === true : dishType(dish) === filter
+}
+
+/** Whether the dish is the beer's star pairing ("La favorita"). */
+export function isFavoriteDish(beer: Beer, dishName: string): boolean {
+  const name = dishName.toLowerCase()
+  return beer.pairings.some((p) => p.dish.toLowerCase() === name)
 }
 
 /** Builds a SuggestedDish-shaped match from a star pairing when needed. */
@@ -75,21 +80,13 @@ function dishFromPairing(
   dishName: string,
   affinity: number,
   principle: string,
-  category?: DishCategory | null,
 ): SuggestedDish {
-  const inferred =
-    category ??
-    beer.suggestedDishes.find((d) => d.name.toLowerCase() === dishName.toLowerCase())
-      ?.category ??
-    beer.suggestedDishes[0]?.category ??
-    'meat'
   const existing = beer.suggestedDishes.find(
     (d) => d.name.toLowerCase() === dishName.toLowerCase(),
   )
   return {
     name: dishName,
-    category: inferred,
-    emoji: existing?.emoji ?? CATEGORY_FALLBACK_EMOJI[inferred],
+    category: existing?.category ?? beer.suggestedDishes[0]?.category ?? 'meat',
     affinity,
     principle: existing?.principle ?? principle,
   }
@@ -102,7 +99,7 @@ function dishFromPairing(
 export function searchByFood(
   guide: Guide,
   query: string,
-  dishCategory?: DishCategory | null,
+  dishFilter?: DishFilter | null,
 ): FoodMatch[] {
   const q = query.trim().toLowerCase()
   const matches: FoodMatch[] = []
@@ -111,16 +108,18 @@ export function searchByFood(
     let best: FoodMatch | null = null
 
     for (const dish of beer.suggestedDishes) {
-      if (dishCategory && dish.category !== dishCategory) continue
+      if (dishFilter && !matchesFilter(dish, dishFilter)) continue
 
+      // Local dishes win ties so they are not buried by equal international ones.
+      const bonus = dish.local ? 0.5 : 0
       let score = 0
       if (!q) {
-        score = dish.affinity
+        score = dish.affinity + bonus
       } else {
         const name = dish.name.toLowerCase()
         const principle = dish.principle.toLowerCase()
-        if (name.includes(q)) score = 200 + dish.affinity
-        else if (principle.includes(q)) score = 80 + dish.affinity
+        if (name.includes(q)) score = 200 + dish.affinity + bonus
+        else if (principle.includes(q)) score = 80 + dish.affinity + bonus
         else continue
       }
 
@@ -129,32 +128,27 @@ export function searchByFood(
       }
     }
 
-    for (const pairing of beer.pairings) {
+    // Browsing (no query) lists suggested dishes, which carry a real "why";
+    // star pairings only compete when the query names them.
+    for (const pairing of q ? beer.pairings : []) {
       const dishName = pairing.dish.toLowerCase()
       const ingredientsHit = pairing.keyIngredients.some((ing) =>
         ing.toLowerCase().includes(q),
       )
-      const nameHit = q !== '' && dishName.includes(q)
+      const nameHit = dishName.includes(q)
 
-      if (q && !nameHit && !ingredientsHit) continue
+      if (!nameHit && !ingredientsHit) continue
 
-      // Prefer an existing suggested dish with the same name for emoji/category.
+      // Prefer an existing suggested dish with the same name for its category.
       const linked = beer.suggestedDishes.find(
         (d) => d.name.toLowerCase() === dishName,
       )
-      if (dishCategory) {
-        const cat = linked?.category
-        if (cat && cat !== dishCategory) continue
-        if (!cat) continue
-      }
+      if (dishFilter && (!linked || !matchesFilter(linked, dishFilter))) continue
 
       const affinity = linked?.affinity ?? 5
-      let score = affinity
-      if (nameHit) score = 220 + affinity
-      else if (ingredientsHit) score = 120 + affinity
-      else if (!q) score = affinity
+      const score = (nameHit ? 220 : 120) + affinity
 
-      const dish = linked ?? dishFromPairing(beer, pairing.dish, affinity, 'Maridaje estrella', dishCategory)
+      const dish = linked ?? dishFromPairing(beer, pairing.dish, affinity, STAR_PRINCIPLE)
       if (!best || score > best.score) {
         best = { beer, dish, score }
       }
@@ -164,26 +158,4 @@ export function searchByFood(
   }
 
   return matches.sort((a, b) => b.score - a.score || a.beer.name.localeCompare(b.beer.name, 'es'))
-}
-
-/**
- * Drink → food: styles matching a beer query (name, id, category, descriptors).
- * Dish previews come from each beer's suggestedDishes in the UI.
- */
-export function searchByDrink(guide: Guide, query: string): Beer[] {
-  const q = query.trim().toLowerCase()
-  if (!q) return catalogs[guide]
-
-  return catalogs[guide].filter((beer) => {
-    const haystack = [
-      beer.id,
-      beer.name,
-      beer.category,
-      ...beer.sensoryProfile.descriptors,
-      beer.glass.type,
-    ]
-      .join(' ')
-      .toLowerCase()
-    return haystack.includes(q)
-  })
 }

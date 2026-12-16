@@ -85,7 +85,7 @@ export function VitalStats({ stats }: { stats: VitalStatsData }) {
         range={stats.ibu}
         max={100}
         icon={<Flame className="h-3.5 w-3.5" />}
-        segmentClass="bg-amber-500"
+        segmentClass="bg-sb-brand"
       />
       <StatRow
         label="Color"
@@ -93,7 +93,7 @@ export function VitalStats({ stats }: { stats: VitalStatsData }) {
         range={stats.srm}
         max={40}
         icon={<Droplet className="h-3.5 w-3.5" />}
-        segmentClass="bg-amber-400"
+        segmentClass="bg-sb-brand-hover"
         trackStyle={{ background: SRM_GRADIENT }}
       />
       <StatRow
@@ -102,7 +102,7 @@ export function VitalStats({ stats }: { stats: VitalStatsData }) {
         range={stats.abv}
         max={12}
         icon={<Percent className="h-3.5 w-3.5" />}
-        segmentClass="bg-amber-500"
+        segmentClass="bg-sb-brand"
       />
     </div>
   )

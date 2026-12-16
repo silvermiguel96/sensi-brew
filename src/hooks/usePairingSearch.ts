@@ -1,65 +1,57 @@
 import { useDeferredValue, useMemo, useState } from 'react'
-import { searchByDrink, searchByFood } from '../data/beers'
-import type { DishCategory, Guide } from '../types/beer'
+import { searchBeers, searchByFood } from '../data/beers'
+import type { DishFilter, Guide } from '../types/beer'
 
-/** Direction of the casual pairing search. */
-export type PairingDirection = 'food' | 'drink'
-
-/** Casual food↔beer search state for a BJCP guide. */
+/** Home search state: one query that finds both dishes and beer styles. */
 export function usePairingSearch(guide: Guide) {
   const [query, setQueryState] = useState('')
-  const [direction, setDirection] = useState<PairingDirection>('food')
-  const [dishCategory, setDishCategory] = useState<DishCategory | null>(null)
+  const [dishFilter, setDishFilter] = useState<DishFilter | null>(null)
   const [prevGuide, setPrevGuide] = useState(guide)
 
   if (prevGuide !== guide) {
     setPrevGuide(guide)
-    setDishCategory(null)
+    setDishFilter(null)
   }
 
   /** Typing/pasting clears the dish chip so search is not AND-blocked. */
   const setQuery = (value: string) => {
     setQueryState(value)
-    if (value.trim()) setDishCategory(null)
+    if (value.trim()) setDishFilter(null)
   }
 
   const deferredQuery = useDeferredValue(query)
 
   const foodResults = useMemo(
-    () => searchByFood(guide, deferredQuery, dishCategory),
-    [guide, deferredQuery, dishCategory],
+    () => searchByFood(guide, deferredQuery, dishFilter),
+    [guide, deferredQuery, dishFilter],
   )
 
-  const drinkResults = useMemo(
-    () => searchByDrink(guide, deferredQuery),
+  /** Styles only show up while searching; browsing lists dishes. */
+  const styleResults = useMemo(
+    () => (deferredQuery.trim() ? searchBeers(guide, deferredQuery) : []),
     [guide, deferredQuery],
   )
 
-  /** Activating a dish category clears the search box. */
-  const toggleDishCategory = (cat: DishCategory) => {
-    setDishCategory((prev) => (prev === cat ? null : cat))
+  /** Activating a dish chip clears the search box. */
+  const toggleDishFilter = (filter: DishFilter) => {
+    setDishFilter((prev) => (prev === filter ? null : filter))
     setQueryState('')
   }
 
   const clearFilters = () => {
     setQueryState('')
-    setDishCategory(null)
+    setDishFilter(null)
   }
-
-  const hasFilters =
-    query !== '' || (direction === 'food' && dishCategory !== null)
 
   return {
     query,
     setQuery,
-    direction,
-    setDirection,
-    dishCategory,
-    setDishCategory,
-    toggleDishCategory,
+    dishFilter,
+    setDishFilter,
+    toggleDishFilter,
     foodResults,
-    drinkResults,
+    styleResults,
     clearFilters,
-    hasFilters,
+    hasFilters: query !== '' || dishFilter !== null,
   }
 }

@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { SuggestedDish } from '../types/beer'
 import { motion, useReducedMotion } from 'framer-motion'
-import { ChevronLeft, ChevronRight, Sparkles, UtensilsCrossed } from 'lucide-react'
-import { DISH_CATEGORIES } from '../lib/pairing'
+import { ArrowRight, ChevronLeft, ChevronRight, UtensilsCrossed } from 'lucide-react'
+import { DISH_CATEGORIES, DISH_TYPES, dishType, GENERIC_PRINCIPLE, STAR_PRINCIPLE } from '../lib/pairing'
+import { DishIllustration } from './DishIllustration'
 import { SectionTitle } from './SectionTitle'
 
 interface DishCardProps {
@@ -10,11 +11,13 @@ interface DishCardProps {
   index: number
 }
 
-/** Dish card: generated "image" (gradient + emoji), affinity and principle. */
+/** Dish card: generated illustration, dish type and why it works. */
 function DishCard({ dish, index }: DishCardProps) {
   const reduceMotion = useReducedMotion()
   const category = DISH_CATEGORIES[dish.category]
-  const Icon = category.icon
+  const type = DISH_TYPES[dishType(dish)]
+  const Icon = type.icon
+  const showPrinciple = dish.principle !== STAR_PRINCIPLE && dish.principle !== GENERIC_PRINCIPLE
 
   return (
     <motion.article
@@ -28,56 +31,35 @@ function DishCard({ dish, index }: DishCardProps) {
     >
       {/* Dish "image" */}
       <div
-        className="relative flex h-36 items-center justify-center overflow-hidden"
-        style={{ background: category.gradient }}
+        className="relative h-36 overflow-hidden border-b border-sb-border-strong"
+        style={{ background: category.tint }}
         aria-hidden
       >
-        <span className="text-6xl drop-shadow-[0_6px_12px_rgba(0,0,0,0.45)] transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3">
-          {dish.emoji}
-        </span>
-
-        {/* Shine / reflection */}
-        <span className="pointer-events-none absolute inset-0 bg-linear-to-t from-zinc-950/60 via-transparent to-white/10" />
+        <DishIllustration
+          name={dish.name}
+          category={dish.category}
+          className="mx-auto h-full w-auto transition-transform duration-500 group-hover:scale-105"
+        />
 
         {/* Category */}
         <span
-          className={`absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-bold tracking-wide uppercase ${category.chipClass}`}
+          className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full border border-sb-border-strong bg-sb-bg px-2.5 py-1 text-xs font-bold tracking-wide text-sb-text uppercase"
         >
           <Icon className="h-3.5 w-3.5" />
-          {category.label}
+          {type.label}
+          {dish.local && ' · Paisa'}
         </span>
-
-        {/* Affinity */}
-        <div
-          className="absolute right-2.5 bottom-2.5 flex items-end gap-1 rounded-full bg-zinc-950/80 px-2 py-1"
-          role="img"
-          aria-label={`Afinidad ${dish.affinity} de 5`}
-        >
-          {Array.from({ length: 5 }).map((_, i) => (
-            <span
-              key={i}
-              className={`w-1 shrink-0 rounded-full ${
-                i < dish.affinity ? 'bg-amber-400' : 'bg-white/25'
-              }`}
-              style={{ height: 6 + i * 2 }}
-            />
-          ))}
-        </div>
       </div>
 
       {/* Content */}
       <div className="p-4">
         <h3 className="text-base leading-snug font-bold text-sb-title">{dish.name}</h3>
-
-        <motion.span
-          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.05 + index * 0.05 }}
-          className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1.5 text-sm font-semibold text-sb-accent transition-colors group-hover:bg-amber-500/15"
-        >
-          <Sparkles className="h-3 w-3 text-sb-accent" />
-          {dish.principle}
-        </motion.span>
+        {showPrinciple && (
+          <p className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-sb-accent">
+            <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden />
+            {dish.principle}
+          </p>
+        )}
       </div>
     </motion.article>
   )
@@ -177,7 +159,6 @@ export function SuggestedDishes({ dishes }: SuggestedDishesProps) {
         <SectionTitle
           icon={<UtensilsCrossed className="h-4 w-4" />}
           title="Platos sugeridos"
-          hint="nivel de afinidad"
         />
 
         <div className="flex shrink-0 gap-1.5">
@@ -227,11 +208,11 @@ export function SuggestedDishes({ dishes }: SuggestedDishesProps) {
               aria-selected={i === activePage}
               onClick={() => goToPage(i)}
               aria-label={`Ir a la página ${i + 1} de ${pageCount}`}
-              className="grid h-11 place-items-center px-1.5 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
+              className="grid h-11 min-w-6 place-items-center px-1.5 focus-visible:ring-2 focus-visible:ring-sb-focus focus-visible:outline-none"
             >
               <span
                 className={`h-1.5 rounded-full transition-all duration-300 ${
-                  i === activePage ? 'w-6 bg-amber-500' : 'w-1.5 bg-sb-muted/50'
+                  i === activePage ? 'w-6 bg-sb-brand' : 'w-1.5 bg-sb-muted/50'
                 }`}
               />
             </button>
