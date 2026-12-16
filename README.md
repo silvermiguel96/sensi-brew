@@ -50,6 +50,8 @@ Estáticos en `public/`: `robots.txt` (permite buscadores y bots de IA),
 
 ## Comandos
 
+Requiere **Node 26 LTS** (`nvm use` lee `.nvmrc`).
+
 ```bash
 npm install        # dependencias
 npm run dev        # desarrollo (HMR)

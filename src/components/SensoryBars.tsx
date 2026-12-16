@@ -1,5 +1,5 @@
 import type { SensoryIntensity } from '../types/beer'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 
 const AXES: Array<{ key: keyof SensoryIntensity; label: string }> = [
   { key: 'bitterness', label: 'Amargor' },
@@ -34,7 +34,7 @@ export function SensoryBars({
             <span className="w-28 shrink-0 text-sm font-medium text-sb-body">{axis.label}</span>
             <span className="flex flex-1 gap-1" aria-hidden>
               {Array.from({ length: 5 }).map((_, i) => (
-                <motion.span
+                <m.span
                   key={i}
                   className="h-3 flex-1 rounded-sm border border-sb-border-strong"
                   style={

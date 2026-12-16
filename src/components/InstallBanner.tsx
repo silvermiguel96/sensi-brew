@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import {
   ArrowUpFromLine,
   Check,
@@ -54,7 +54,7 @@ export function IosInstallGuide({
   return (
     <AnimatePresence initial={false}>
       {open && (
-        <motion.div
+        <m.div
           initial={reduceMotion ? false : { height: 0, opacity: 0 }}
           animate={{ height: 'auto', opacity: 1 }}
           exit={reduceMotion ? undefined : { height: 0, opacity: 0 }}
@@ -64,7 +64,7 @@ export function IosInstallGuide({
           <div className={className}>
             <IosSteps compact={compact} />
           </div>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   )
@@ -98,7 +98,7 @@ export function InstallBanner() {
       : null
 
   return (
-    <motion.section
+    <m.section
       aria-label="Instalar SensiBrew"
       initial={reduceMotion ? false : { opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
@@ -165,6 +165,6 @@ export function InstallBanner() {
         open={guideOpen && isIOS}
         className="mt-4 rounded-xl border border-sb-border bg-sb-fill p-4"
       />
-    </motion.section>
+    </m.section>
   )
 }

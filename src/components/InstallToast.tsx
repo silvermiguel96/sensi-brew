@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { Download, X, type LucideIcon } from 'lucide-react'
 import { useInstallPrompt } from '../hooks/useInstallPrompt'
 import { IosInstallGuide } from './InstallBanner'
@@ -52,7 +52,7 @@ export function InstallToast() {
   return (
     <AnimatePresence>
       {show && (
-        <motion.div
+        <m.div
           role="status"
           aria-live="polite"
           initial={reduceMotion ? false : { opacity: 0, y: 24 }}
@@ -109,7 +109,7 @@ export function InstallToast() {
               <X className="h-4 w-4" aria-hidden />
             </button>
           </div>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   )

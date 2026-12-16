@@ -1,5 +1,5 @@
 import type { Range, VitalStats as VitalStatsData } from '../types/beer'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import { Droplet, Flame, Percent } from 'lucide-react'
 import { SRM_GRADIENT } from '../lib/srm'
 
@@ -46,7 +46,7 @@ function StatBar({
         className="relative h-2.5 overflow-hidden rounded-full bg-sb-fill-strong ring-1 ring-sb-border"
         style={trackStyle}
       >
-        <motion.div
+        <m.div
           className={`absolute inset-y-0 rounded-full ${segmentClass}`}
           style={{ left: `${left}%`, width: `${width}%` }}
           initial={reduceMotion ? false : { scaleX: 0, opacity: 0 }}

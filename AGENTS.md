@@ -22,6 +22,7 @@ these rules, point out the conflict and ask.
 
 ## 2. Stack (this is NOT Next.js)
 
+- **Node 26 LTS** (`engines` in `package.json`, `.nvmrc`; Vercel uses the same).
 - **Vite 8 + React 19 + strict TypeScript** (SPA, no SSR).
 - **Tailwind CSS v4** (`@import 'tailwindcss'` + `@theme` in `src/index.css`,
   no `tailwind.config`).
@@ -127,7 +128,11 @@ Reuse these instead of re-implementing:
   `focus-visible` rings on every interactive element.
 - Respect `prefers-reduced-motion` (`useReducedMotion()` from Framer Motion
   and the CSS media query).
-- Animate with Framer Motion.
+- Animate with Framer Motion through `m.*` components (never `motion.*`):
+  `<LazyMotion strict>` in `App.tsx` loads `domAnimation` from
+  `lib/motionFeatures.ts` after the first paint. No `layout`/`layoutId`
+  (they need `domMax`, ~14 KB more). Non-critical UI (feedback, install toast,
+  analytics) is `lazy()`-loaded in `App.tsx`.
 
 ## 9. Git (hard rule: read-only)
 

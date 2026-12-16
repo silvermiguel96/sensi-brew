@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 
 interface SectionTitleProps {
   icon?: ReactNode
@@ -12,7 +12,7 @@ export function SectionTitle({ icon, title, hint }: SectionTitleProps) {
   const reduceMotion = useReducedMotion()
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, x: -12 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, amount: 0.8 }}
@@ -24,6 +24,6 @@ export function SectionTitle({ icon, title, hint }: SectionTitleProps) {
         {title}
       </h2>
       {hint && <span className="text-sm font-medium text-sb-muted">{hint}</span>}
-    </motion.div>
+    </m.div>
   )
 }

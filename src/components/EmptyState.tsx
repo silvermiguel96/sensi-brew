@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+import { m } from 'framer-motion'
 import { Beer, X } from 'lucide-react'
 
 /** "No results" panel with an optional button to clear search and filters. */
@@ -20,7 +20,7 @@ export function EmptyState({
     : 'Sin resultados'
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       className="glass-panel rounded-2xl py-16 text-center"
@@ -34,6 +34,6 @@ export function EmptyState({
           Limpiar búsqueda y filtros
         </button>
       )}
-    </motion.div>
+    </m.div>
   )
 }

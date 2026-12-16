@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { useLocation } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { Check, MessageSquare, X } from 'lucide-react'
 import {
   submitFeedback,
@@ -125,7 +125,7 @@ export function FeedbackWidget() {
 
       <AnimatePresence>
         {open && (
-          <motion.div
+          <m.div
             className="fixed inset-0 z-[60] flex items-end justify-center p-4 sm:items-center"
             initial={reduceMotion ? false : { opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -138,7 +138,7 @@ export function FeedbackWidget() {
               className="absolute inset-0 bg-zinc-950/60"
               onClick={close}
             />
-            <motion.div
+            <m.div
               role="dialog"
               aria-modal="true"
               aria-labelledby={titleId}
@@ -262,8 +262,8 @@ export function FeedbackWidget() {
                   </button>
                 </form>
               )}
-            </motion.div>
-          </motion.div>
+            </m.div>
+          </m.div>
         )}
       </AnimatePresence>
     </>

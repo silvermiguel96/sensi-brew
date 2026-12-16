@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { EmptyState } from '../components/EmptyState'
 import { FilterChip } from '../components/FilterChip'
 import { SearchInput } from '../components/SearchInput'
@@ -38,7 +38,7 @@ export function Styles({ guide }: { guide: Guide }) {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pt-8 pb-20 sm:px-6">
-      <motion.header
+      <m.header
         initial={reduceMotion ? false : { opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, ease: [0.25, 1, 0.5, 1] }}
@@ -49,9 +49,9 @@ export function Styles({ guide }: { guide: Guide }) {
         <p className="text-balance mt-3 max-w-xl text-lg leading-relaxed text-sb-body">
           Cada estilo con su color, sus sabores y los platos con los que va.
         </p>
-      </motion.header>
+      </m.header>
 
-      <motion.div
+      <m.div
         initial={reduceMotion ? false : { opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.05, ease: [0.25, 1, 0.5, 1] }}
@@ -81,7 +81,7 @@ export function Styles({ guide }: { guide: Guide }) {
             ))}
           </div>
         )}
-      </motion.div>
+      </m.div>
 
       <div className="mt-8 mb-4 flex flex-wrap items-center justify-between gap-3">
         <p role="status" aria-live="polite" className="text-sm font-medium tracking-wide text-sb-muted">
@@ -119,13 +119,13 @@ export function Styles({ guide }: { guide: Guide }) {
       )}
 
       {results.length > 0 && (
-        <motion.div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
+        <m.div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
           <AnimatePresence mode="popLayout">
             {results.slice(0, visible).map((beer, i) => (
               <StyleCard key={beer.id} beer={beer} index={i % STYLES_BATCH} query={query} />
             ))}
           </AnimatePresence>
-        </motion.div>
+        </m.div>
       )}
 
       {results.length > visible && (

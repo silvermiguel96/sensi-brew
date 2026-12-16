@@ -118,9 +118,6 @@ export default defineConfig({
           if (id.includes('node_modules/firebase')) {
             return 'vendor-firebase'
           }
-          if (id.includes('node_modules/framer-motion')) {
-            return 'vendor-motion'
-          }
           if (/src\/data\/beers-\d{4}\.json/.test(id)) {
             return 'beers-data'
           }

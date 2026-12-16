@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import type { SensoryProfile } from '../types/beer'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { Coffee, Eye, Waves, Wind } from 'lucide-react'
 
 const TABS = [
@@ -61,14 +61,13 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
               }`}
             >
               {isActive && (
-                <motion.span
-                  layoutId="sensory-tab-indicator"
+                // Pops in instead of sliding: a shared `layoutId` would need the
+                // heavier domMax features chunk (~14 KB more, gzip).
+                <m.span
                   className="absolute inset-0 rounded-full bg-sb-brand"
-                  transition={
-                    reduceMotion
-                      ? { duration: 0 }
-                      : { type: 'spring', stiffness: 300, damping: 30 }
-                  }
+                  initial={reduceMotion ? false : { opacity: 0, scale: 0.85 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                 />
               )}
               <span className="relative flex items-center gap-1.5">
@@ -82,7 +81,7 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
 
       <div className="relative mt-4 min-h-[7.5rem]">
         <AnimatePresence mode="wait">
-          <motion.div
+          <m.div
             key={active}
             role="tabpanel"
             id={`sensory-panel-${active}`}
@@ -95,7 +94,7 @@ export function SensoryTabs({ profile }: SensoryTabsProps) {
             <p className="text-pretty text-base leading-relaxed text-sb-body">
               {profile[active]}
             </p>
-          </motion.div>
+          </m.div>
         </AnimatePresence>
       </div>
     </div>

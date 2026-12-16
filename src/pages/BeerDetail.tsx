@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { ArrowLeft, ArrowRight, Beer, ChevronDown, Gauge } from 'lucide-react'
 import { catalogs, getBeerById } from '../data/beers'
 import { srmMid, srmToColor } from '../lib/srm'
@@ -138,7 +138,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
 
   return (
     <AnimatePresence mode="wait">
-      <motion.article
+      <m.article
         key={beer.id}
         initial={reduceMotion ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -155,7 +155,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
           }}
         >
           <div className="relative flex flex-col items-center gap-6 text-center sm:flex-row-reverse sm:items-center sm:justify-between sm:gap-12 sm:text-left">
-            <motion.div
+            <m.div
               className="flex shrink-0 flex-col items-center gap-3"
               initial={reduceMotion ? false : { opacity: 0, scale: 0.8, y: 12 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -175,7 +175,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
                   También en la edición {otherGuide} <span aria-hidden>↗</span>
                 </button>
               )}
-            </motion.div>
+            </m.div>
 
             <div className="min-w-0 flex-1">
               <span className="rounded-md bg-sb-brand/10 px-2.5 py-1.5 text-sm font-bold tracking-widest text-sb-accent uppercase">
@@ -251,7 +251,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
 
           <AnimatePresence initial={false}>
             {techOpen && (
-              <motion.div
+              <m.div
                 id="tech-sheet-panel"
                 initial={reduceMotion ? false : { height: 0, opacity: 0 }}
                 animate={{ height: 'auto', opacity: 1 }}
@@ -260,7 +260,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
                 className="overflow-hidden"
               >
                 <div className="mt-4">{technicalBlock}</div>
-              </motion.div>
+              </m.div>
             )}
           </AnimatePresence>
         </div>
@@ -291,7 +291,7 @@ export function BeerDetail({ guide, setGuide }: BeerDetailProps) {
             <ArrowRight className="h-4 w-4 shrink-0 text-sb-muted transition-transform group-hover:translate-x-0.5" aria-hidden />
           </Link>
         </nav>
-      </motion.article>
+      </m.article>
     </AnimatePresence>
   )
 }

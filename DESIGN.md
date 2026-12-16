@@ -110,7 +110,7 @@ Contenedor: `mx-auto w-full max-w-6xl px-4 sm:px-6`. Ritmo vertical amplio (`mt-
 
 ## 7. Movimiento
 
-Framer Motion, curva `ease: [0.25, 1, 0.5, 1]`. Entradas de 0.4–0.5 s, escalonadas ≤ 0.04 s por tarjeta; los segmentos de `SensoryBars` aparecen al entrar en pantalla.
+Framer Motion con componentes `m.*` y `LazyMotion` (las animaciones cargan después del primer pintado; sin animaciones de layout), curva `ease: [0.25, 1, 0.5, 1]`. Entradas de 0.4–0.5 s, escalonadas ≤ 0.04 s por tarjeta; los segmentos de `SensoryBars` aparecen al entrar en pantalla.
 
 Obligatorio: `useReducedMotion()` en cada componente animado (`initial={false}`) y, en CSS, `@media (prefers-reduced-motion: reduce)` apaga burbujas, espuma, scroll suave y el movimiento de `glow-hover`.
 

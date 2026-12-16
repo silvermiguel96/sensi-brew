@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 
 interface SrmColorPillProps {
   hex: string
@@ -11,7 +11,7 @@ export function SrmColorPill({ hex, min, max }: SrmColorPillProps) {
   const reduceMotion = useReducedMotion()
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, scale: 0.7 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.5, ease: [0.25, 1, 0.5, 1], delay: 0.05 }}
@@ -30,6 +30,6 @@ export function SrmColorPill({ hex, min, max }: SrmColorPillProps) {
           Color {hex}
         </span>
       </span>
-    </motion.div>
+    </m.div>
   )
 }

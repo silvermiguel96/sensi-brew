@@ -1,9 +1,7 @@
 import { Suspense, lazy, useEffect, useState, type ReactNode } from 'react'
 import { BrowserRouter, Link, Route, Routes, useLocation } from 'react-router-dom'
-import { AnimatePresence } from 'framer-motion'
+import { AnimatePresence, LazyMotion } from 'framer-motion'
 import { Beer, Moon, Sun, WifiOff } from 'lucide-react'
-import { FeedbackWidget } from './components/FeedbackWidget'
-import { InstallToast } from './components/InstallToast'
 import { readStorage, writeStorage } from './lib/storage'
 import type { Guide } from './types/beer'
 import { Home } from './pages/Home'
@@ -13,11 +11,27 @@ const THEME_KEY = 'sensibrew-theme'
 
 // The detail view loads on demand => separate chunk.
 const BeerDetail = lazy(() =>
-  import('./pages/BeerDetail').then((m) => ({ default: m.BeerDetail })),
+  import('./pages/BeerDetail').then((mod) => ({ default: mod.BeerDetail })),
 )
-const Styles = lazy(() => import('./pages/Styles').then((m) => ({ default: m.Styles })))
+const Styles = lazy(() => import('./pages/Styles').then((mod) => ({ default: mod.Styles })))
 const NotFound = lazy(() =>
-  import('./pages/NotFound').then((m) => ({ default: m.NotFound })),
+  import('./pages/NotFound').then((mod) => ({ default: mod.NotFound })),
+)
+
+// Not needed for the first paint: loaded on demand, outside the main chunk.
+const InstallToast = lazy(() =>
+  import('./components/InstallToast').then((mod) => ({ default: mod.InstallToast })),
+)
+const FeedbackWidget = lazy(() =>
+  import('./components/FeedbackWidget').then((mod) => ({ default: mod.FeedbackWidget })),
+)
+const Analytics = lazy(() =>
+  import('@vercel/analytics/react').then((mod) => ({ default: mod.Analytics })),
+)
+const loadMotionFeatures = () => import('./lib/motionFeatures').then((mod) => mod.domAnimation)
+
+const SpeedInsights = lazy(() =>
+  import('@vercel/speed-insights/react').then((mod) => ({ default: mod.SpeedInsights })),
 )
 
 /** Loading skeleton for lazy chunks (feels faster than a lone spinner). */
@@ -224,33 +238,41 @@ export default function App() {
   }
 
   return (
-    <BrowserRouter>
-      <div className="min-h-dvh bg-sb-bg">
-        {/* Keyboard skip link: visible only on focus */}
-        <a
-          href="#content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-100 focus:rounded-full focus:bg-sb-brand focus:px-4 focus:py-2 focus:text-base focus:font-bold focus:text-sb-on-brand focus:outline-none"
-        >
-          Saltar al contenido
-        </a>
-        {/* Soft cellar-like ambient light */}
-        <div
-          aria-hidden
-          className="pointer-events-none fixed inset-x-0 top-0 h-[420px] bg-[radial-gradient(100%_60%_at_50%_0%,rgba(251,191,36,0.06),transparent_70%)]"
-        />
-        <div className="relative">
-          <Header guide={guide} onSelectGuide={changeGuide} />
-          <main id="content" tabIndex={-1} className="focus:outline-none">
-            <AnimatedRoutes guide={guide} setGuide={changeGuide} />
-          </main>
-          <footer className="border-t border-sb-border px-4 py-8 text-center text-sm leading-relaxed text-sb-muted">
-            SensiBrew · Hecho en Medellín, a punta de cerveza y buena comida · Funciona sin internet
-          </footer>
-          {/* Discreet install invitation outside Home */}
-          <InstallToast />
-          <FeedbackWidget />
+    // `m` components animate once the features chunk arrives; `strict` stops
+    // anyone from importing the heavy `motion` component again.
+    <LazyMotion features={loadMotionFeatures} strict>
+      <BrowserRouter>
+        <div className="min-h-dvh bg-sb-bg">
+          {/* Keyboard skip link: visible only on focus */}
+          <a
+            href="#content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-100 focus:rounded-full focus:bg-sb-brand focus:px-4 focus:py-2 focus:text-base focus:font-bold focus:text-sb-on-brand focus:outline-none"
+          >
+            Saltar al contenido
+          </a>
+          {/* Soft cellar-like ambient light */}
+          <div
+            aria-hidden
+            className="pointer-events-none fixed inset-x-0 top-0 h-[420px] bg-[radial-gradient(100%_60%_at_50%_0%,rgba(251,191,36,0.06),transparent_70%)]"
+          />
+          <div className="relative">
+            <Header guide={guide} onSelectGuide={changeGuide} />
+            <main id="content" tabIndex={-1} className="focus:outline-none">
+              <AnimatedRoutes guide={guide} setGuide={changeGuide} />
+            </main>
+            <footer className="border-t border-sb-border px-4 py-8 text-center text-sm leading-relaxed text-sb-muted">
+              SensiBrew · Hecho en Medellín, a punta de cerveza y buena comida · Funciona sin internet
+            </footer>
+            {/* Discreet install invitation outside Home */}
+            <Suspense fallback={null}>
+              <InstallToast />
+              <FeedbackWidget />
+              <Analytics />
+              <SpeedInsights />
+            </Suspense>
+          </div>
         </div>
-      </div>
-    </BrowserRouter>
+      </BrowserRouter>
+    </LazyMotion>
   )
 }

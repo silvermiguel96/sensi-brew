@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import type { Beer, SuggestedDish } from '../types/beer'
 import { ArrowRight, Star } from 'lucide-react'
 import { isFavoriteDish } from '../data/beers'
@@ -24,7 +24,7 @@ export function PairingResultCard({ beer, dish, index }: PairingResultCardProps)
   const color = srmToColor(mid)
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={reduceMotion ? undefined : { opacity: 0, scale: 0.96 }}
@@ -89,6 +89,6 @@ export function PairingResultCard({ beer, dish, index }: PairingResultCardProps)
           className="relative h-28 w-16 shrink-0 sm:h-32 sm:w-[4.5rem]"
         />
       </Link>
-    </motion.div>
+    </m.div>
   )
 }

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { SuggestedDish } from '../types/beer'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import { ArrowRight, ChevronLeft, ChevronRight, UtensilsCrossed } from 'lucide-react'
 import { DISH_CATEGORIES, DISH_TYPES, dishType, GENERIC_PRINCIPLE, STAR_PRINCIPLE } from '../lib/pairing'
 import { DishIllustration } from './DishIllustration'
@@ -20,7 +20,7 @@ function DishCard({ dish, index }: DishCardProps) {
   const showPrinciple = dish.principle !== STAR_PRINCIPLE && dish.principle !== GENERIC_PRINCIPLE
 
   return (
-    <motion.article
+    <m.article
       data-dish-card
       initial={reduceMotion ? false : { opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
@@ -61,7 +61,7 @@ function DishCard({ dish, index }: DishCardProps) {
           </p>
         )}
       </div>
-    </motion.article>
+    </m.article>
   )
 }
 

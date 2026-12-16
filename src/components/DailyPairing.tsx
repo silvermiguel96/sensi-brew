@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { ArrowRight, RefreshCw } from 'lucide-react'
 import { catalogs, isFavoriteDish } from '../data/beers'
 import { DISH_CATEGORIES, DISH_TYPES, dishType, GENERIC_PRINCIPLE, STAR_PRINCIPLE } from '../lib/pairing'
@@ -45,7 +45,7 @@ export function DailyPairing({ guide }: { guide: Guide }) {
       className="glass-panel relative overflow-hidden rounded-3xl"
     >
       <AnimatePresence mode="wait" initial={false}>
-        <motion.div
+        <m.div
           key={`${beer.id}-${dish.name}`}
           initial={reduceMotion ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -110,7 +110,7 @@ export function DailyPairing({ guide }: { guide: Guide }) {
               </button>
             </div>
           </div>
-        </motion.div>
+        </m.div>
       </AnimatePresence>
     </section>
   )

@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, m, useReducedMotion } from 'framer-motion'
 import { ArrowRight, MapPin, type LucideIcon } from 'lucide-react'
 import { DailyPairing } from '../components/DailyPairing'
 import { EmptyState } from '../components/EmptyState'
@@ -107,14 +107,14 @@ export function Home({ guide }: { guide: Guide }) {
           </div>
         </div>
 
-        <motion.div
+        <m.div
           initial={reduceMotion ? false : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1, ease: [0.25, 1, 0.5, 1] }}
           className={q ? 'max-lg:hidden' : ''}
         >
           <DailyPairing key={guide} guide={guide} />
-        </motion.div>
+        </m.div>
       </div>
 
       {!q && (
@@ -217,9 +217,9 @@ function ResultBlock({
       <h2 className="mb-3 font-serif text-2xl font-semibold text-sb-title">
         {title} <span className="text-base font-normal text-sb-muted tabular-nums">({total})</span>
       </h2>
-      <motion.div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
+      <m.div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
         <AnimatePresence mode="popLayout">{children(shown)}</AnimatePresence>
-      </motion.div>
+      </m.div>
       {shown < total && (
         <button
           type="button"

@@ -1,5 +1,5 @@
 import { useId, useRef } from 'react'
-import { motion, useInView, useReducedMotion } from 'framer-motion'
+import { m, useInView, useReducedMotion } from 'framer-motion'
 import { shade, srmToColor } from '../lib/srm'
 
 interface BeerGlassProps {
@@ -215,7 +215,7 @@ interface FillProps {
  */
 function Fill({ color, bubbles, foam, full, animated }: FillProps) {
   return (
-    <motion.div
+    <m.div
       className="absolute inset-0"
       initial={animated ? { clipPath: 'inset(100% 0 0 0)' } : false}
       animate={{ clipPath: full ? 'inset(0% 0 0 0)' : 'inset(100% 0 0 0)' }}
@@ -258,7 +258,7 @@ function Fill({ color, bubbles, foam, full, animated }: FillProps) {
         style={{ top: `${foam + 5}%` }}
       />
       <div className="absolute inset-y-[18%] left-[14%] w-1 rounded-full bg-white/25 blur-[1px]" />
-    </motion.div>
+    </m.div>
   )
 }
 

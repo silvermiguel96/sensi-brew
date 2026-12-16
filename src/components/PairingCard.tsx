@@ -1,5 +1,5 @@
 import type { Pairing } from '../types/beer'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import { UtensilsCrossed } from 'lucide-react'
 import { SectionTitle } from './SectionTitle'
 
@@ -16,7 +16,7 @@ export function PairingCard({
   const reduceMotion = useReducedMotion()
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       whileHover={reduceMotion ? undefined : { scale: 1.01, y: -2 }}
@@ -52,6 +52,6 @@ export function PairingCard({
           {pairing.chemistry}
         </p>
       </div>
-    </motion.div>
+    </m.div>
   )
 }

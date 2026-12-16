@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import type { Beer } from '../types/beer'
 import { formatRange } from '../lib/range'
 import { srmMid, srmToColor } from '../lib/srm'
@@ -49,7 +49,7 @@ export function StyleCard({ beer, index, query }: StyleCardProps) {
   const dishes = [...beer.suggestedDishes].sort((a, b) => b.affinity - a.affinity).slice(0, 3)
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={reduceMotion ? undefined : { opacity: 0, scale: 0.96 }}
@@ -105,6 +105,6 @@ export function StyleCard({ beer, index, query }: StyleCardProps) {
           </ul>
         </div>
       </Link>
-    </motion.div>
+    </m.div>
   )
 }

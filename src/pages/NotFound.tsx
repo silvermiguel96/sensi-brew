@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, useReducedMotion } from 'framer-motion'
+import { m, useReducedMotion } from 'framer-motion'
 import { ArrowLeft, Compass } from 'lucide-react'
 
 /** 404 page styled consistently with the rest of the app. */
@@ -22,7 +22,7 @@ export function NotFound() {
   }, [])
 
   return (
-    <motion.div
+    <m.div
       initial={reduceMotion ? false : { opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: [0.25, 1, 0.5, 1] }}
@@ -46,6 +46,6 @@ export function NotFound() {
           Volver al inicio
         </Link>
       </div>
-    </motion.div>
+    </m.div>
   )
 }
