@@ -83,6 +83,11 @@ export default defineConfig({
         // The per-route static pages and the social image are for crawlers:
         // offline, every route is served by the app shell (index.html).
         globIgnores: ['**/vendor-firebase*.js', 'estilo/**', 'estilos/**', 'og-image.png', 'ai-catalog.json'],
+        // A new deploy takes over open tabs right away (index.html reloads
+        // once on controllerchange), instead of serving the old cache.
+        clientsClaim: true,
+        skipWaiting: true,
+        cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',
         navigateFallbackDenylist: [
           /^\/\.well-known\//,
